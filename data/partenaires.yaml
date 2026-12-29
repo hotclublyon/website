@@ -1,5 +1,5 @@
 # Partenaires. Les logos sont dans assets/media/partenaires/ ; sans logo, le nom est affiché.
-- titre: { fr: "Partenaires institutionnels", en: "Public partners", es: "Socios institucionales", pt-br: "Parceiros institucionais", zh: "机构合作伙伴", ja: "公的パートナー" }
+- titre: { fr: "Partenaires institutionnels", en: "Public partners", es: "Socios institucionales", pt-br: "Parceiros institucionais", zh: "机构合作伙伴", ja: "公的パートナー", it: "Partner istituzionali", de: "Institutionelle Partner", nl: "Institutionele partners", ko: "공공 파트너" }
   membres:
     - { nom: "DRAC Auvergne-Rhône-Alpes", url: "https://www.culture.gouv.fr/Regions/Drac-Auvergne-Rhone-Alpes", logo: /media/partenaires/drac.png }
     - { nom: "Région Auvergne-Rhône-Alpes", url: "https://www.auvergnerhonealpes.fr/", logo: /media/partenaires/region.png }
@@ -8,17 +8,17 @@
     - { nom: "ONLYLYON", url: "https://www.onlylyon.com/", logo: /media/partenaires/onlylyon.png }
     - { nom: "Centre national de la musique", url: "https://cnm.fr/", logo: /media/partenaires/cnm.png }
     - { nom: "SPEDIDAM", url: "https://www.spedidam.fr/", logo: /media/partenaires/spedidam.png }
-- titre: { fr: "Partenaires privés", en: "Private partners", es: "Socios privados", pt-br: "Parceiros privados", zh: "私营合作伙伴", ja: "民間パートナー" }
+- titre: { fr: "Partenaires privés", en: "Private partners", es: "Socios privados", pt-br: "Parceiros privados", zh: "私营合作伙伴", ja: "民間パートナー", it: "Partner privati", de: "Private Partner", nl: "Private partners", ko: "민간 파트너" }
   membres:
     - { nom: "Pianos Lyon", url: "https://www.pianos-lyon.com/", logo: /media/partenaires/pianos-lyon.png }
     - { nom: "Grand Hôtel des Terreaux", url: "https://www.hotel-lyon-grandhoteldesterreaux.fr/" }
     - { nom: "Lyon Drum Store", url: "https://www.facebook.com/lyondrumstore/", logo: /media/partenaires/lyon-drum-store.png }
     - { nom: "ASBA Drums", url: "https://www.asbadrums.com/", logo: /media/partenaires/asba.png }
-- titre: { fr: "Écoles de musique partenaires", en: "Partner music schools", es: "Escuelas de música asociadas", pt-br: "Escolas de música parceiras", zh: "合作音乐学校", ja: "提携音楽学校" }
+- titre: { fr: "Écoles de musique partenaires", en: "Partner music schools", es: "Escuelas de música asociadas", pt-br: "Escolas de música parceiras", zh: "合作音乐学校", ja: "提携音楽学校", it: "Scuole di musica partner", de: "Partner-Musikschulen", nl: "Partnermuziekscholen", ko: "제휴 음악 학교" }
   membres:
     - { nom: "ENM de Villeurbanne", url: "http://www.enm-villeurbanne.fr/", logo: /media/partenaires/enm-villeurbanne.jpg }
     - { nom: "Conservatoire de Lyon", url: "http://www.conservatoire-lyon.fr/", logo: /media/partenaires/conservatoire-lyon.jpg }
-- titre: { fr: "Réseaux", en: "Networks", es: "Redes", pt-br: "Redes", zh: "行业网络", ja: "ネットワーク" }
+- titre: { fr: "Réseaux", en: "Networks", es: "Redes", pt-br: "Redes", zh: "行业网络", ja: "ネットワーク", it: "Reti", de: "Netzwerke", nl: "Netwerken", ko: "네트워크" }
   membres:
     - { nom: "Grand Bureau", url: "http://grandbureau.fr/", logo: /media/partenaires/grand-bureau.png }
     - { nom: "JAZZ(s)RA", url: "http://www.jazzsra.fr/", logo: /media/partenaires/jazzra.jpg }

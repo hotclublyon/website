@@ -11,6 +11,8 @@
 :root:lang(zh) { --serif: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', sans-serif; --sans: system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', sans-serif; }
 :root:lang(ja) { --serif: 'Hiragino Sans', 'Yu Gothic', Meiryo, 'Noto Sans JP', 'Noto Sans CJK JP', sans-serif; --sans: system-ui, 'Hiragino Sans', 'Yu Gothic', Meiryo, 'Noto Sans JP', 'Noto Sans CJK JP', sans-serif; }
 :is(:lang(zh), :lang(ja)) :is(h1, h2, h3) { line-height: 1.35; word-break: auto-phrase; }
+:root:lang(ko) { --serif: system-ui, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif; --sans: system-ui, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif; word-break: keep-all; overflow-wrap: break-word; }
+:lang(ko) :is(h1, h2, h3) { line-height: 1.35; }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.65 var(--sans); }
@@ -56,6 +58,7 @@ a { color: inherit; }
 .nav__list a { display: block; padding: .5rem 0; text-decoration: none; font-weight: 500; white-space: nowrap; border-bottom: 2px solid transparent; }
 .nav__list a:hover, .nav__list a[aria-current] { border-color: var(--gold); }
 .nav__cta { display: flex; gap: .6rem; }
+.nav__cta .btn { white-space: nowrap; }
 .langs { position: relative; font-size: .95rem; }
 .langs summary { display: flex; align-items: center; gap: .4rem; padding: .5rem 0; cursor: pointer; list-style: none; white-space: nowrap; }
 .langs summary::-webkit-details-marker { display: none; }
@@ -66,7 +69,7 @@ a { color: inherit; }
 .langs a[aria-current] { font-weight: 700; }
 .nav-toggle { position: absolute; opacity: 0; pointer-events: none; }
 .nav-btn { display: none; }
-@media (max-width: 68em) {
+@media (max-width: 76em) {
   .nav-btn { display: grid; gap: 5px; margin-left: auto; padding: .8rem .4rem; cursor: pointer; }
   .nav-btn span { width: 26px; height: 2px; background: #fff; transition: transform .2s, opacity .2s; }
   .nav-toggle:focus-visible + .nav-btn { outline: 3px solid var(--gold); }
@@ -253,6 +256,7 @@ a { color: inherit; }
 .prose blockquote { margin: 1.5rem 0; padding-left: 1.3rem; border-left: 3px solid var(--gold); font: 700 1.3rem/1.4 var(--serif); }
 .prose blockquote footer { margin-top: .5rem; font: 400 1rem var(--sans); opacity: .8; }
 .prose > .btn { margin: 1rem .5rem 0 0; }
+.prose > p > .btn { margin: 0 .5rem .6rem 0; vertical-align: top; }
 .prose figure { margin: 1.6rem 0 0; }
 .prose figure img { border-radius: var(--r); }
 .prose figcaption { margin-top: .5rem; color: var(--muted); font-size: .95rem; }

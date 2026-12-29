@@ -1,17 +1,17 @@
 # Articles de la boutique. Les photos sont dans assets/media/boutique/.
-- nom: { fr: "Sweat classique brodé", en: "Embroidered classic sweatshirt", es: "Sudadera clásica bordada", pt-br: "Moletom clássico bordado", zh: "经典刺绣卫衣", ja: "刺繍入りクラシックスウェット" }
-  tailles: { fr: "Du S au XL", en: "S to XL", es: "De la S a la XL", pt-br: "Do S ao XL", zh: "S 至 XL", ja: "S〜XL" }
+- nom: { fr: "Sweat classique brodé", en: "Embroidered classic sweatshirt", es: "Sudadera clásica bordada", pt-br: "Moletom clássico bordado", zh: "经典刺绣卫衣", ja: "刺繍入りクラシックスウェット", it: "Felpa classica ricamata", de: "Klassisches Sweatshirt, bestickt", nl: "Klassieke geborduurde sweater", ko: "클래식 자수 스웨트셔츠" }
+  tailles: { fr: "Du S au XL", en: "S to XL", es: "De la S a la XL", pt-br: "Do S ao XL", zh: "S 至 XL", ja: "S〜XL", it: "Dalla S alla XL", de: "S bis XL", nl: "S tot XL", ko: "S~XL" }
   prix: 32
   image: /media/boutique/sweat.jpg
-- nom: { fr: "T-shirt classique brodé", en: "Embroidered classic T-shirt", es: "Camiseta clásica bordada", pt-br: "Camiseta clássica bordada", zh: "经典刺绣 T 恤", ja: "刺繍入りクラシックTシャツ" }
-  tailles: { fr: "Du S au XL", en: "S to XL", es: "De la S a la XL", pt-br: "Do S ao XL", zh: "S 至 XL", ja: "S〜XL" }
+- nom: { fr: "T-shirt classique brodé", en: "Embroidered classic T-shirt", es: "Camiseta clásica bordada", pt-br: "Camiseta clássica bordada", zh: "经典刺绣 T 恤", ja: "刺繍入りクラシックTシャツ", it: "T-shirt classica ricamata", de: "Klassisches T-Shirt, bestickt", nl: "Klassiek geborduurd T-shirt", ko: "클래식 자수 티셔츠" }
+  tailles: { fr: "Du S au XL", en: "S to XL", es: "De la S a la XL", pt-br: "Do S ao XL", zh: "S 至 XL", ja: "S〜XL", it: "Dalla S alla XL", de: "S bis XL", nl: "S tot XL", ko: "S~XL" }
   prix: 20
   image: /media/boutique/t-shirt.jpg
-- nom: { fr: "Bonnet classique brodé", en: "Embroidered classic beanie", es: "Gorro clásico bordado", pt-br: "Gorro clássico bordado", zh: "经典刺绣毛线帽", ja: "刺繍入りクラシックニット帽" }
-  tailles: { fr: "Taille unique", en: "One size", es: "Talla única", pt-br: "Tamanho único", zh: "均码", ja: "フリーサイズ" }
+- nom: { fr: "Bonnet classique brodé", en: "Embroidered classic beanie", es: "Gorro clásico bordado", pt-br: "Gorro clássico bordado", zh: "经典刺绣毛线帽", ja: "刺繍入りクラシックニット帽", it: "Berretto classico ricamato", de: "Klassische Mütze, bestickt", nl: "Klassieke geborduurde muts", ko: "클래식 자수 비니" }
+  tailles: { fr: "Taille unique", en: "One size", es: "Talla única", pt-br: "Tamanho único", zh: "均码", ja: "フリーサイズ", it: "Taglia unica", de: "Einheitsgröße", nl: "One size", ko: "프리 사이즈" }
   prix: 18
   image: /media/boutique/bonnet.jpg
-- nom: { fr: "Casquette classique brodée", en: "Embroidered classic cap", es: "Gorra clásica bordada", pt-br: "Boné clássico bordado", zh: "经典刺绣鸭舌帽", ja: "刺繍入りクラシックキャップ" }
-  tailles: { fr: "Taille unique", en: "One size", es: "Talla única", pt-br: "Tamanho único", zh: "均码", ja: "フリーサイズ" }
+- nom: { fr: "Casquette classique brodée", en: "Embroidered classic cap", es: "Gorra clásica bordada", pt-br: "Boné clássico bordado", zh: "经典刺绣鸭舌帽", ja: "刺繍入りクラシックキャップ", it: "Cappellino classico ricamato", de: "Klassische Cap, bestickt", nl: "Klassieke geborduurde pet", ko: "클래식 자수 캡" }
+  tailles: { fr: "Taille unique", en: "One size", es: "Talla única", pt-br: "Tamanho único", zh: "均码", ja: "フリーサイズ", it: "Taglia unica", de: "Einheitsgröße", nl: "One size", ko: "프리 사이즈" }
   prix: 18
   image: /media/boutique/casquette.jpg

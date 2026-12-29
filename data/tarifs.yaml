@@ -3,7 +3,7 @@
 saison: "2026-2027"
 
 adhesions:
-  - nom: { fr: "Adhésion Avantage", en: "Avantage membership", es: "Adhesión Avantage", pt-br: "Associação Avantage", zh: "Avantage 会员", ja: "Avantage会員" }
+  - nom: { fr: "Adhésion Avantage", en: "Avantage membership", es: "Adhesión Avantage", pt-br: "Associação Avantage", zh: "Avantage 会员", ja: "Avantage会員", it: "Adesione Avantage", de: "Mitgliedschaft Avantage", nl: "Lidmaatschap Avantage", ko: "Avantage 회원" }
     detail:
       fr: "Tarifs préférentiels sur les concerts et les jam sessions, accès aux abonnements."
       en: "Reduced prices for concerts and jam sessions, access to season passes."
@@ -11,7 +11,11 @@ adhesions:
       pt-br: "Preços reduzidos em shows e jam sessions, acesso aos pacotes."
       zh: "音乐会和即兴演奏会享优惠票价，可购买演出套票。"
       ja: "コンサートとジャムセッションの割引、回数券の購入が可能。"
-  - nom: { fr: "Adhésion Pass Jam", en: "Pass Jam membership", es: "Adhesión Pass Jam", pt-br: "Associação Pass Jam", zh: "Pass Jam 会员", ja: "Pass Jam会員" }
+      it: "Prezzi ridotti per concerti e jam session, accesso agli abbonamenti."
+      de: "Ermäßigte Preise für Konzerte und Jamsessions, Zugang zu den Abos."
+      nl: "Lagere prijzen voor concerten en jamsessies, toegang tot de abonnementen."
+      ko: "공연과 잼 세션 할인, 공연 패스 구매 가능."
+  - nom: { fr: "Adhésion Pass Jam", en: "Pass Jam membership", es: "Adhesión Pass Jam", pt-br: "Associação Pass Jam", zh: "Pass Jam 会员", ja: "Pass Jam会員", it: "Adesione Pass Jam", de: "Mitgliedschaft Pass Jam", nl: "Lidmaatschap Pass Jam", ko: "Pass Jam 회원" }
     prix: 30
     detail:
       fr: "Entrée gratuite à toutes les jam sessions, tarifs préférentiels sur les concerts, accès aux abonnements."
@@ -20,25 +24,29 @@ adhesions:
       pt-br: "Entrada gratuita em todas as jam sessions, preços reduzidos nos shows, acesso aos pacotes."
       zh: "免费参加所有即兴演奏会，音乐会享优惠票价，可购买演出套票。"
       ja: "すべてのジャムセッションが無料。コンサートの割引、回数券の購入が可能。"
+      it: "Ingresso gratuito a tutte le jam session, prezzi ridotti per i concerti, accesso agli abbonamenti."
+      de: "Freier Eintritt zu allen Jamsessions, ermäßigte Preise für Konzerte, Zugang zu den Abos."
+      nl: "Gratis toegang tot alle jamsessies, lagere prijzen voor concerten, toegang tot de abonnementen."
+      ko: "모든 잼 세션 무료 입장, 공연 할인, 공연 패스 구매 가능."
 
 abonnements:
-  - nom: { fr: "Découverte", en: "Découverte", es: "Découverte", pt-br: "Découverte", zh: "Découverte", ja: "Découverte" }
+  - nom: { fr: "Découverte", en: "Découverte", es: "Découverte", pt-br: "Découverte", zh: "Découverte", ja: "Découverte", it: "Découverte", de: "Découverte", nl: "Découverte", ko: "Découverte" }
     prix: 70
-    detail: { fr: "5 concerts de la gamme « régulier »", en: "5 concerts from the “régulier” range", es: "5 conciertos de la gama «régulier»", pt-br: "5 shows da categoria “régulier”", zh: "5 场 “régulier” 类别音乐会", ja: "「régulier」区分のコンサート5回" }
-  - nom: { fr: "Fidélité", en: "Fidélité", es: "Fidélité", pt-br: "Fidélité", zh: "Fidélité", ja: "Fidélité" }
+    detail: { fr: "5 concerts de la gamme « régulier »", en: "5 concerts from the “régulier” range", es: "5 conciertos de la gama «régulier»", pt-br: "5 shows da categoria “régulier”", zh: "5 场 “régulier” 类别音乐会", ja: "「régulier」区分のコンサート5回", it: "5 concerti della fascia «régulier»", de: "5 Konzerte der Kategorie „régulier“", nl: "5 concerten uit de categorie “régulier”", ko: "‘régulier’ 등급 공연 5회" }
+  - nom: { fr: "Fidélité", en: "Fidélité", es: "Fidélité", pt-br: "Fidélité", zh: "Fidélité", ja: "Fidélité", it: "Fidélité", de: "Fidélité", nl: "Fidélité", ko: "Fidélité" }
     prix: 120
-    detail: { fr: "10 concerts de la gamme « régulier »", en: "10 concerts from the “régulier” range", es: "10 conciertos de la gama «régulier»", pt-br: "10 shows da categoria “régulier”", zh: "10 场 “régulier” 类别音乐会", ja: "「régulier」区分のコンサート10回" }
-  - nom: { fr: "Passion", en: "Passion", es: "Passion", pt-br: "Passion", zh: "Passion", ja: "Passion" }
+    detail: { fr: "10 concerts de la gamme « régulier »", en: "10 concerts from the “régulier” range", es: "10 conciertos de la gama «régulier»", pt-br: "10 shows da categoria “régulier”", zh: "10 场 “régulier” 类别音乐会", ja: "「régulier」区分のコンサート10回", it: "10 concerti della fascia «régulier»", de: "10 Konzerte der Kategorie „régulier“", nl: "10 concerten uit de categorie “régulier”", ko: "‘régulier’ 등급 공연 10회" }
+  - nom: { fr: "Passion", en: "Passion", es: "Passion", pt-br: "Passion", zh: "Passion", ja: "Passion", it: "Passion", de: "Passion", nl: "Passion", ko: "Passion" }
     prix: 190
-    detail: { fr: "Concerts illimités de la gamme « régulier »", en: "Unlimited concerts from the “régulier” range", es: "Conciertos ilimitados de la gama «régulier»", pt-br: "Shows ilimitados da categoria “régulier”", zh: "“régulier” 类别音乐会不限场次", ja: "「régulier」区分のコンサートに何度でも" }
+    detail: { fr: "Concerts illimités de la gamme « régulier »", en: "Unlimited concerts from the “régulier” range", es: "Conciertos ilimitados de la gama «régulier»", pt-br: "Shows ilimitados da categoria “régulier”", zh: "“régulier” 类别音乐会不限场次", ja: "「régulier」区分のコンサートに何度でも", it: "Concerti illimitati della fascia «régulier»", de: "Unbegrenzt Konzerte der Kategorie „régulier“", nl: "Onbeperkt concerten uit de categorie “régulier”", ko: "‘régulier’ 등급 공연 무제한" }
 
 jam:
-  - nom: { fr: "Avec l’adhésion Pass Jam", en: "With Pass Jam membership", es: "Con la adhesión Pass Jam", pt-br: "Com a associação Pass Jam", zh: "Pass Jam 会员", ja: "Pass Jam会員" }
+  - nom: { fr: "Avec l’adhésion Pass Jam", en: "With Pass Jam membership", es: "Con la adhesión Pass Jam", pt-br: "Com a associação Pass Jam", zh: "Pass Jam 会员", ja: "Pass Jam会員", it: "Con l’adesione Pass Jam", de: "Mit Mitgliedschaft Pass Jam", nl: "Met lidmaatschap Pass Jam", ko: "Pass Jam 회원" }
     prix: 0
-    detail: { fr: "Une cotisation annuelle de 30 € pour entrer gratuitement à toutes les jam sessions.", en: "A €30 yearly membership gives free entry to every jam session.", es: "Una cuota anual de 30 € para entrar gratis a todas las jam sessions.", pt-br: "Uma anuidade de 30 € para entrar de graça em todas as jam sessions.", zh: "年费 30 €，免费参加所有即兴演奏会。", ja: "年会費30 €で、すべてのジャムセッションに無料で入場できます。" }
-  - nom: { fr: "Avec l’adhésion Avantage", en: "With Avantage membership", es: "Con la adhesión Avantage", pt-br: "Com a associação Avantage", zh: "Avantage 会员", ja: "Avantage会員" }
+    detail: { fr: "Une cotisation annuelle de 30 € pour entrer gratuitement à toutes les jam sessions.", en: "A €30 yearly membership gives free entry to every jam session.", es: "Una cuota anual de 30 € para entrar gratis a todas las jam sessions.", pt-br: "Uma anuidade de 30 € para entrar de graça em todas as jam sessions.", zh: "年费 30 €，免费参加所有即兴演奏会。", ja: "年会費30 €で、すべてのジャムセッションに無料で入場できます。", it: "Una quota annuale di 30 € per entrare gratis a tutte le jam session.", de: "Ein Jahresbeitrag von 30 € für freien Eintritt zu allen Jamsessions.", nl: "Een jaarbijdrage van € 30 voor gratis toegang tot alle jamsessies.", ko: "연회비 30 €로 모든 잼 세션에 무료로 입장하실 수 있습니다." }
+  - nom: { fr: "Avec l’adhésion Avantage", en: "With Avantage membership", es: "Con la adhesión Avantage", pt-br: "Com a associação Avantage", zh: "Avantage 会员", ja: "Avantage会員", it: "Con l’adesione Avantage", de: "Mit Mitgliedschaft Avantage", nl: "Met lidmaatschap Avantage", ko: "Avantage 회원" }
     prix: 5
-    detail: { fr: "Entrée à tarif réduit.", en: "Reduced entry.", es: "Entrada reducida.", pt-br: "Entrada com desconto.", zh: "优惠票价。", ja: "割引料金。" }
-  - nom: { fr: "Sans adhésion", en: "Without membership", es: "Sin adhesión", pt-br: "Sem associação", zh: "非会员", ja: "非会員" }
+    detail: { fr: "Entrée à tarif réduit.", en: "Reduced entry.", es: "Entrada reducida.", pt-br: "Entrada com desconto.", zh: "优惠票价。", ja: "割引料金。", it: "Ingresso ridotto.", de: "Ermäßigter Eintritt.", nl: "Toegang met korting.", ko: "할인 요금." }
+  - nom: { fr: "Sans adhésion", en: "Without membership", es: "Sin adhesión", pt-br: "Sem associação", zh: "非会员", ja: "非会員", it: "Senza adesione", de: "Ohne Mitgliedschaft", nl: "Zonder lidmaatschap", ko: "비회원" }
     prix: 9
-    detail: { fr: "Entrée plein tarif.", en: "Full-price entry.", es: "Entrada a precio completo.", pt-br: "Entrada inteira.", zh: "全价票。", ja: "通常料金。" }
+    detail: { fr: "Entrée plein tarif.", en: "Full-price entry.", es: "Entrada a precio completo.", pt-br: "Entrada inteira.", zh: "全价票。", ja: "通常料金。", it: "Ingresso intero.", de: "Voller Preis.", nl: "Toegang tegen volle prijs.", ko: "일반 요금." }

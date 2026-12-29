@@ -69,18 +69,42 @@ summaryLength = 30
     weight = 4
     [languages.pt-br.params]
       description = 'Hot Club de Lyon, o clube de jazz mais antigo da Europa ainda em atividade: shows e jam sessions de quarta a sábado, no coração de Lyon.'
+  [languages.it]
+    label = 'Italiano'
+    locale = 'it'
+    weight = 5
+    [languages.it.params]
+      description = 'Hot Club de Lyon, il più antico jazz club d’Europa ancora in attività: concerti e jam session dal mercoledì al sabato, nel cuore di Lione.'
+  [languages.de]
+    label = 'Deutsch'
+    locale = 'de'
+    weight = 6
+    [languages.de.params]
+      description = 'Hot Club de Lyon, der älteste noch aktive Jazzclub Europas: Konzerte und Jamsessions von Mittwoch bis Samstag im Herzen von Lyon.'
+  [languages.nl]
+    label = 'Nederlands'
+    locale = 'nl'
+    weight = 7
+    [languages.nl.params]
+      description = 'Hot Club de Lyon, de oudste nog actieve jazzclub van Europa: concerten en jamsessies van woensdag tot en met zaterdag in het hart van Lyon.'
   [languages.zh]
     label = '中文'
     locale = 'zh-CN'
-    weight = 5
+    weight = 8
     [languages.zh.params]
       description = 'Hot Club de Lyon，欧洲至今仍在营业的最古老爵士俱乐部：每周三至周六在里昂市中心举办音乐会与即兴演奏会（jam session）。'
   [languages.ja]
     label = '日本語'
     locale = 'ja-JP'
-    weight = 6
+    weight = 9
     [languages.ja.params]
       description = 'Hot Club de Lyon（ホット・クラブ・ド・リヨン）は、現在も営業を続けるヨーロッパ最古のジャズクラブ。リヨンの中心部で、水曜から土曜までコンサートとジャムセッションを開催しています。'
+  [languages.ko]
+    label = '한국어'
+    locale = 'ko-KR'
+    weight = 10
+    [languages.ko.params]
+      description = 'Hot Club de Lyon은 지금도 운영 중인 유럽에서 가장 오래된 재즈 클럽입니다. 리옹 중심부에서 수요일부터 토요일까지 공연과 잼 세션이 열립니다.'
 
 # Menus : le libellé affiché est le titre de la page, dans la langue du visiteur.
 [menus]
@@ -147,7 +171,7 @@ summaryLength = 30
     weight = 20
 
 # Tout le contenu est rédigé en français (fichier.md). Une traduction se fait en ajoutant
-# fichier.en.md, fichier.es.md, fichier.pt-br.md, fichier.zh.md ou fichier.ja.md à côté. Sans traduction, la version française est affichée.
+# fichier.<langue>.md à côté (en, es, pt-br, it, de, nl, zh, ja, ko). Sans traduction, la version française est affichée.
 [module]
   [[module.mounts]]
     source = 'content'
@@ -156,7 +180,7 @@ summaryLength = 30
     source = 'content'
     target = 'content'
     [module.mounts.sites.matrix]
-      languages = ['en', 'es', 'pt-br', 'zh', 'ja']
+      languages = ['en', 'es', 'pt-br', 'it', 'de', 'nl', 'zh', 'ja', 'ko']
 
 [imaging]
   resampleFilter = 'Lanczos'

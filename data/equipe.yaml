@@ -1,21 +1,21 @@
 # Équipe affichée sur la page « Le Hot Club ».
-- groupe: { fr: "Conseil d’administration", en: "Board", es: "Junta directiva", pt-br: "Conselho de administração", zh: "理事会", ja: "理事会" }
+- groupe: { fr: "Conseil d’administration", en: "Board", es: "Junta directiva", pt-br: "Conselho de administração", zh: "理事会", ja: "理事会", it: "Consiglio direttivo", de: "Vorstand", nl: "Bestuur", ko: "이사회" }
   membres:
     - nom: "Ludwig Laisné"
-      role: { fr: "Président", en: "President", es: "Presidencia", pt-br: "Presidência", zh: "主席", ja: "会長" }
+      role: { fr: "Président", en: "President", es: "Presidencia", pt-br: "Presidência", zh: "主席", ja: "会長", it: "Presidenza", de: "Vorsitz", nl: "Voorzitter", ko: "회장" }
     - nom: "Gilles Regal"
-      role: { fr: "Secrétaire", en: "Secretary", es: "Secretaría", pt-br: "Secretaria", zh: "秘书", ja: "書記" }
+      role: { fr: "Secrétaire", en: "Secretary", es: "Secretaría", pt-br: "Secretaria", zh: "秘书", ja: "書記", it: "Segreteria", de: "Schriftführung", nl: "Secretaris", ko: "총무" }
     - nom: "Jamel-Cédric Lema"
-      role: { fr: "Trésorier", en: "Treasurer", es: "Tesorería", pt-br: "Tesouraria", zh: "财务", ja: "会計" }
+      role: { fr: "Trésorier", en: "Treasurer", es: "Tesorería", pt-br: "Tesouraria", zh: "财务", ja: "会計", it: "Tesoreria", de: "Finanzen", nl: "Penningmeester", ko: "회계" }
     - nom: "Martine Couttelin"
-      role: { fr: "Membre du conseil d’administration", en: "Board member", es: "Miembro de la junta directiva", pt-br: "Integrante do conselho de administração", zh: "理事", ja: "理事" }
+      role: { fr: "Membre du conseil d’administration", en: "Board member", es: "Miembro de la junta directiva", pt-br: "Integrante do conselho de administração", zh: "理事", ja: "理事", it: "Membro del consiglio direttivo", de: "Vorstandsmitglied", nl: "Bestuurslid", ko: "이사" }
     - nom: "Adrien Bernet"
-      role: { fr: "Membre du conseil d’administration", en: "Board member", es: "Miembro de la junta directiva", pt-br: "Integrante do conselho de administração", zh: "理事", ja: "理事" }
+      role: { fr: "Membre du conseil d’administration", en: "Board member", es: "Miembro de la junta directiva", pt-br: "Integrante do conselho de administração", zh: "理事", ja: "理事", it: "Membro del consiglio direttivo", de: "Vorstandsmitglied", nl: "Bestuurslid", ko: "이사" }
     - nom: "Marion Batard"
-      role: { fr: "Membre du conseil d’administration", en: "Board member", es: "Miembro de la junta directiva", pt-br: "Integrante do conselho de administração", zh: "理事", ja: "理事" }
-- groupe: { fr: "Équipe salariée", en: "Staff", es: "Equipo", pt-br: "Equipe", zh: "工作团队", ja: "スタッフ" }
+      role: { fr: "Membre du conseil d’administration", en: "Board member", es: "Miembro de la junta directiva", pt-br: "Integrante do conselho de administração", zh: "理事", ja: "理事", it: "Membro del consiglio direttivo", de: "Vorstandsmitglied", nl: "Bestuurslid", ko: "이사" }
+- groupe: { fr: "Équipe salariée", en: "Staff", es: "Equipo", pt-br: "Equipe", zh: "工作团队", ja: "スタッフ", it: "Personale", de: "Festes Team", nl: "Vaste medewerkers", ko: "직원" }
   membres:
     - nom: "Barnabé Millat"
-      role: { fr: "Régisseur général et barman", en: "Stage manager and bar", es: "Regiduría general y bar", pt-br: "Direção técnica e bar", zh: "舞台技术总管兼酒吧", ja: "舞台監督・バー担当" }
+      role: { fr: "Régisseur général et barman", en: "Stage manager and bar", es: "Regiduría general y bar", pt-br: "Direção técnica e bar", zh: "舞台技术总管兼酒吧", ja: "舞台監督・バー担当", it: "Direzione tecnica e bar", de: "Technische Leitung und Bar", nl: "Technische leiding en bar", ko: "무대 총괄 및 바" }
     - nom: "Alice Padioleau"
-      role: { fr: "Administration, production et communication", en: "Administration, production and communication", es: "Administración, producción y comunicación", pt-br: "Administração, produção e comunicação", zh: "行政、制作与宣传", ja: "事務・制作・広報" }
+      role: { fr: "Administration, production et communication", en: "Administration, production and communication", es: "Administración, producción y comunicación", pt-br: "Administração, produção e comunicação", zh: "行政、制作与宣传", ja: "事務・制作・広報", it: "Amministrazione, produzione e comunicazione", de: "Verwaltung, Produktion und Kommunikation", nl: "Administratie, productie en communicatie", ko: "행정, 제작, 홍보" }
