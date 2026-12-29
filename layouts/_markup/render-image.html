@@ -1,0 +1,8 @@
+{{- $res := resources.Get (strings.TrimPrefix "/" .Destination) -}}
+{{- if .Title }}<figure>{{ end -}}
+{{- if $res -}}
+  {{- partial "img.html" (dict "res" $res "alt" .PlainText "sizes" "(min-width: 60em) 760px, 100vw") -}}
+{{- else -}}
+  <img src="{{ .Destination | safeURL }}" alt="{{ .PlainText }}" loading="lazy">
+{{- end -}}
+{{- with .Title }}<figcaption>{{ . }}</figcaption></figure>{{ end -}}

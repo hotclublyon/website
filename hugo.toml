@@ -1,0 +1,163 @@
+# Configuration du site du Hot Club de Lyon.
+# Les informations pratiques (adresse, liens, réseaux sociaux) se modifient dans [params] ci-dessous.
+
+baseURL = 'https://hotclublyon.github.io/website/'
+title = 'Hot Club de Lyon'
+defaultContentLanguage = 'fr'
+timeZone = 'Europe/Paris'
+buildFuture = true              # indispensable : les concerts à venir ont une date dans le futur
+enableRobotsTXT = true
+disableKinds = ['taxonomy', 'term']
+summaryLength = 30
+
+[pagination]
+  pagerSize = 40
+
+[permalinks.page]
+  agenda = '/agenda/:contentbasename/'
+  mag = '/mag/:contentbasename/'
+
+[params]
+  # Liens externes
+  billetterie = 'https://billetterie.hotclubjazzlyon.com/'
+  abonnements = 'https://billetterie.hotclubjazzlyon.com/abonnements'
+  don = 'https://www.helloasso.com/associations/hot-club-de-lyon/collectes/soutenez-le-hot-club-de-lyon'
+  formulaireProgrammation = 'https://docs.google.com/forms/d/e/1FAIpQLSeX03nQYCj155awvIhdAm4qo9SalE3newfsJH2sgq3Lm8Ibwg/viewform'
+  # Adresse du formulaire d'inscription à la newsletter (formulaire hébergé par Brevo).
+  # Tant que ce champ est vide, le bouton « Newsletter » ouvre un e-mail pré-rempli.
+  newsletter = ''
+  avisGoogle = 'https://www.google.com/maps/search/?api=1&query=Hot+Club+de+Lyon%2C+26+rue+Lanterne%2C+69001+Lyon'
+  carte = 'https://www.openstreetmap.org/search?query=26%20rue%20Lanterne%2C%2069001%20Lyon'
+
+  # Coordonnées
+  email = 'contact@hotclubjazzlyon.com'
+  telephone = '04 78 39 54 74'
+  telephoneIntl = '+33478395474'
+  adresse = '26 rue Lanterne'
+  codePostal = '69001'
+  ville = 'Lyon'
+
+  image = '/media/club/scene-concert.jpg'   # image de partage par défaut
+
+  [params.social]
+    instagram = 'https://www.instagram.com/hotclubdelyon'
+    facebook = 'https://www.facebook.com/hotclubjazzlyon'
+    youtube = 'https://www.youtube.com/c/hotclubdelyon'
+
+[languages]
+  [languages.fr]
+    label = 'Français'
+    weight = 1
+    [languages.fr.params]
+      description = 'Le Hot Club de Lyon, plus ancien club de jazz d’Europe encore en activité : concerts et jam sessions du mercredi au samedi, au cœur de la Presqu’île.'
+  [languages.en]
+    label = 'English'
+    weight = 2
+    [languages.en.params]
+      description = 'Hot Club de Lyon, the oldest jazz club in Europe still in operation: concerts and jam sessions from Wednesday to Saturday in the heart of Lyon.'
+  [languages.es]
+    label = 'Español'
+    weight = 3
+    [languages.es.params]
+      description = 'Hot Club de Lyon, el club de jazz en activo más antiguo de Europa: conciertos y jam sessions de miércoles a sábado en el corazón de Lyon.'
+
+# Menus : le libellé affiché est le titre de la page, dans la langue du visiteur.
+[menus]
+  [[menus.main]]
+    pageRef = '/agenda'
+    weight = 10
+  [[menus.main]]
+    pageRef = '/mag'
+    weight = 20
+  [[menus.main]]
+    pageRef = '/infos'
+    weight = 30
+  [[menus.main]]
+    pageRef = '/le-hot-club'
+    weight = 40
+  [[menus.main]]
+    pageRef = '/boutique'
+    weight = 50
+
+  [[menus.programmation]]
+    pageRef = '/agenda'
+    weight = 10
+  [[menus.programmation]]
+    pageRef = '/jam-sessions'
+    weight = 20
+  [[menus.programmation]]
+    pageRef = '/concerts-passes'
+    weight = 30
+  [[menus.programmation]]
+    pageRef = '/billetterie'
+    weight = 40
+
+  [[menus.club]]
+    pageRef = '/le-hot-club'
+    weight = 10
+  [[menus.club]]
+    pageRef = '/mag'
+    weight = 20
+  [[menus.club]]
+    pageRef = '/partenaires'
+    weight = 30
+  [[menus.club]]
+    pageRef = '/boutique'
+    weight = 40
+
+  [[menus.participer]]
+    pageRef = '/nous-soutenir'
+    weight = 10
+  [[menus.participer]]
+    pageRef = '/benevoles'
+    weight = 20
+  [[menus.participer]]
+    pageRef = '/musiciens'
+    weight = 30
+  [[menus.participer]]
+    pageRef = '/privatisation'
+    weight = 40
+
+  [[menus.legal]]
+    pageRef = '/mentions-legales'
+    weight = 10
+  [[menus.legal]]
+    pageRef = '/politique-de-confidentialite'
+    weight = 20
+
+# Tout le contenu est rédigé en français (fichier.md). Une traduction se fait en ajoutant
+# fichier.en.md ou fichier.es.md à côté. Sans traduction, la version française est affichée.
+[module]
+  [[module.mounts]]
+    source = 'content'
+    target = 'content'
+  [[module.mounts]]
+    source = 'content'
+    target = 'content'
+    [module.mounts.sites.matrix]
+      languages = ['en', 'es']
+
+[imaging]
+  resampleFilter = 'Lanczos'
+  [imaging.webp]
+    quality = 76
+  [imaging.jpeg]
+    quality = 80
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[outputs]
+  home = ['html']
+  section = ['html']
+
+[sitemap]
+  changeFreq = 'weekly'
+
+# Calendrier de la programmation (/agenda/programmation.ics)
+[outputFormats.calendar]
+  mediaType = 'text/calendar'
+  baseName = 'programmation'
+  isPlainText = true
+  permalinkable = true
+  protocol = 'https://'

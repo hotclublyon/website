@@ -1,0 +1,13 @@
+{{- /* Transforme un lien interne (/billetterie/, /documents/x.pdf) en adresse valable dans la langue courante. */ -}}
+{{- $dest := . -}}
+{{- if strings.HasPrefix $dest "/" -}}
+  {{- $parts := split $dest "#" -}}
+  {{- $path := index $parts 0 -}}
+  {{- $anchor := cond (gt (len $parts) 1) (printf "#%s" (index $parts 1)) "" -}}
+  {{- with site.GetPage (strings.TrimSuffix "/" $path | default "/") -}}
+    {{- $dest = printf "%s%s" .RelPermalink $anchor -}}
+  {{- else -}}
+    {{- $dest = printf "%s%s" (relURL (strings.TrimPrefix "/" $path)) $anchor -}}
+  {{- end -}}
+{{- end -}}
+{{- return $dest -}}

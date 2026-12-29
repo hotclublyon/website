@@ -1,0 +1,12 @@
+<article class="card">
+  <a href="{{ .RelPermalink }}">
+    <div class="card__img">
+      {{- with .Params.image }}{{ partial "img.html" (dict "src" . "alt" "" "ratio" 1.6 "widths" (slice 480 800) "sizes" "(min-width: 56em) 360px, 100vw") }}{{ end -}}
+    </div>
+    <div class="card__body">
+      <p class="card__meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>{{ with .Params.rubrique }} · {{ . }}{{ end }}</p>
+      <h3>{{ .Title }}</h3>
+      <p>{{ .Params.chapo | default (.Summary | plainify | htmlUnescape | truncate 140) }}</p>
+    </div>
+  </a>
+</article>

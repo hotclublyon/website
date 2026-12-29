@@ -1,0 +1,4 @@
+{{- /* Concerts à venir (aujourd'hui inclus), du plus proche au plus lointain. */ -}}
+{{- $today := time.AsTime ((now | time.In "Europe/Paris").Format "2006-01-02") -}}
+{{- $pages := where (where site.RegularPages "Section" "agenda") "Date" "ge" $today -}}
+{{- return $pages.ByDate -}}

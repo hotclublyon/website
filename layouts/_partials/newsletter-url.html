@@ -1,0 +1,5 @@
+{{- $url := site.Params.newsletter -}}
+{{- if not $url -}}
+  {{- $url = printf "mailto:%s?subject=%s&body=%s" site.Params.email (T "newsletter_subject" | urlquery | replaceRE `\+` "%20") (T "newsletter_body" | urlquery | replaceRE `\+` "%20") -}}
+{{- end -}}
+{{- return $url -}}

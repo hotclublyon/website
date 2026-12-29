@@ -1,0 +1,11 @@
+{{- /* Cartes des abonnements (data/tarifs.yaml). */ -}}
+{{- $lang := site.Language.Lang -}}
+<div class="plans">
+  {{- range hugo.Data.tarifs.abonnements }}
+  <div class="plan">
+    <h3>{{ index .nom $lang | default .nom.fr }}</h3>
+    <p class="plan__price">{{ .prix }} €</p>
+    <p>{{ index .detail $lang | default .detail.fr }}</p>
+  </div>
+  {{- end }}
+</div>

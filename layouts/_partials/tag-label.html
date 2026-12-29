@@ -1,0 +1,3 @@
+{{- $label := T (printf "tag_%s" .) -}}
+{{- if not $label }}{{ $label = replace . "-" " " | strings.FirstUpper }}{{ end -}}
+{{- return $label -}}

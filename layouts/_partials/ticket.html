@@ -1,0 +1,20 @@
+{{- /* Carte « ticket » d'un concert (accueil, suggestions). */ -}}
+{{- $full := in (.Params.tags | default slice) "complet" -}}
+<article class="ticket{{ if $full }} is-full{{ end }}" data-date="{{ .Date.Format "2006-01-02" }}">
+  <a class="ticket__link" href="{{ .RelPermalink }}">
+    <div class="ticket__img">
+      {{- with .Params.image }}{{ partial "img.html" (dict "src" . "alt" "" "ratio" 1.0 "widths" (slice 240 480) "sizes" "(min-width: 40em) 180px, 34vw") }}{{ end -}}
+    </div>
+    <div class="ticket__body">
+      <p class="ticket__when">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format "Mon 2 Jan" }}</time>
+        {{ with .Params.heure }}<span>{{ . }}</span>{{ end }}
+      </p>
+      <h3 class="ticket__title">{{ .Title }}</h3>
+      {{- with .Params.soustitre | default .Params.genre }}<p class="ticket__genre">{{ . }}</p>{{ end }}
+      {{- with .Params.tags }}
+      <p class="pills">{{ range first 3 . }}<span class="pill{{ if eq . "complet" }} pill--full{{ end }}">{{ partial "tag-label.html" . }}</span>{{ end }}</p>
+      {{- end }}
+    </div>
+  </a>
+</article>

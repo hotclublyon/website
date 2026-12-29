@@ -1,0 +1,12 @@
+{{- $d := .Description -}}
+{{- if not $d -}}
+  {{- if .IsHome -}}
+    {{- $d = site.Params.description -}}
+  {{- else if and .IsPage (eq .Section "agenda") -}}
+    {{- $d = T "event_description" (dict "Title" .Title "Date" (.Date | time.Format ":date_long") "Genre" (.Params.genre | default "Jazz")) -}}
+  {{- else -}}
+    {{- $d = .Summary | plainify | htmlUnescape | truncate 155 -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $d }}{{ $d = site.Params.description }}{{ end -}}
+{{- return (trim $d " \n") -}}

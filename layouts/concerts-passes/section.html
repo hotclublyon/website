@@ -1,0 +1,22 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+<div class="wrap">
+  {{- with .Content }}<div class="prose intro">{{ . }}</div>{{ end }}
+  {{- $paginator := .Paginate (partial "past.html" .) }}
+  {{- $year := "" }}
+  <div class="archive">
+  {{- range $paginator.Pages }}
+    {{- $y := .Date.Format "2006" }}
+    {{- if ne $y $year }}
+    {{- if $year }}</ul>{{ end }}
+    <h2 class="rule">{{ $y }}</h2>
+    <ul class="archive__list">
+    {{- $year = $y }}
+    {{- end }}
+    <li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format "2 Jan" }}</time> <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.genre }} <span>{{ . | lower }}</span>{{ end }}</li>
+  {{- end }}
+  {{- if $year }}</ul>{{ end }}
+  </div>
+  {{ partial "pagination.html" . }}
+</div>
+{{ end }}

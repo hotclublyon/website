@@ -1,0 +1,8 @@
+{{- $p := .Paginator }}
+{{- if gt $p.TotalPages 1 }}
+<nav class="pager" aria-label="{{ T "pagination" }}">
+  {{- if $p.HasPrev }}<a class="btn btn--line" href="{{ $p.Prev.URL }}" rel="prev">← {{ T "newer" }}</a>{{ else }}<span></span>{{ end }}
+  <span>{{ $p.PageNumber }} / {{ $p.TotalPages }}</span>
+  {{- if $p.HasNext }}<a class="btn btn--line" href="{{ $p.Next.URL }}" rel="next">{{ T "older" }} →</a>{{ else }}<span></span>{{ end }}
+</nav>
+{{- end }}

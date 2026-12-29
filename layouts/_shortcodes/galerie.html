@@ -1,0 +1,15 @@
+{{- /* Galerie de photos, légende facultative après une barre verticale.
+     {{< galerie "/media/club/a.jpg" "/media/club/b.jpg|Ma légende" >}} */ -}}
+{{- $portrait := false -}}{{ if .IsNamedParams }}{{ $portrait = eq (.Get "format") "portrait" }}{{ end -}}
+{{- $items := slice -}}
+{{- if .IsNamedParams }}{{ $items = split (.Get "photos") ";" }}{{ else }}{{ $items = .Params }}{{ end -}}
+<div class="gallery gallery--{{ len $items }}">
+  {{- range $items }}
+  {{- $parts := split . "|" }}
+  {{- $legend := cond (gt (len $parts) 1) (trim (index $parts 1) " ") "" }}
+  <figure>
+    {{ partial "img.html" (dict "src" (trim (index $parts 0) " ") "alt" $legend "ratio" (cond $portrait 0.8 1.5) "widths" (slice 340 480 800) "sizes" "(min-width: 48em) 380px, 100vw") }}
+    {{- with $legend }}<figcaption>{{ . }}</figcaption>{{ end }}
+  </figure>
+  {{- end }}
+</div>

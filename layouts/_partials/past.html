@@ -1,0 +1,3 @@
+{{- $today := time.AsTime ((now | time.In "Europe/Paris").Format "2006-01-02") -}}
+{{- $pages := where (where site.RegularPages "Section" "agenda") "Date" "lt" $today -}}
+{{- return $pages.ByDate.Reverse -}}

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hot Club de Lyon//Programmation//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hot Club de Lyon
+X-WR-TIMEZONE:Europe/Paris
+{{- range $ev := partial "upcoming.html" . }}
+BEGIN:VEVENT
+UID:{{ .Date.Format "20060102" }}-{{ .File.ContentBaseName | urlize }}@hotclubjazzlyon.com
+DTSTAMP:{{ now.UTC.Format "20060102T150405Z" }}
+{{- with .Params.heure }}
+{{- $start := printf "%sT%s:00" ($ev.Date.Format "2006-01-02") (replace . "h" ":") | time.AsTime }}
+DTSTART:{{ $start.UTC.Format "20060102T150405Z" }}
+DTEND:{{ ($start.Add (time.ParseDuration "2h30m")).UTC.Format "20060102T150405Z" }}
+{{- else }}
+DTSTART;VALUE=DATE:{{ .Date.Format "20060102" }}
+{{- end }}
+SUMMARY:{{ .Title | replaceRE `([,;\\])` `\\$1` }}
+LOCATION:Hot Club de Lyon\, {{ site.Params.adresse }}\, {{ site.Params.codePostal }} {{ site.Params.ville }}
+DESCRIPTION:{{ with .Params.genre }}{{ . | replaceRE `([,;\\])` `\\$1` }} — {{ end }}{{ .Permalink }}
+URL:{{ .Permalink }}
+END:VEVENT
+{{- end }}
+END:VCALENDAR

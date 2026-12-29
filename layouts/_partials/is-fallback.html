@@ -1,0 +1,8 @@
+{{- /* Vrai quand la page est affichée en français faute de traduction dans la langue courante. */ -}}
+{{- $fb := false -}}
+{{- if ne .Lang hugo.Sites.Default.Language.Lang -}}
+  {{- with .File -}}
+    {{- if not (strings.Contains .LogicalName (printf ".%s." $.Lang)) }}{{ $fb = true }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $fb -}}

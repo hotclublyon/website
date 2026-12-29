@@ -1,0 +1,36 @@
+{{- $isFallback := partial "is-fallback.html" . -}}
+{{- $desc := partial "description.html" . -}}
+{{- $title := printf "%s — %s" .Title site.Title -}}
+{{- if .IsHome }}{{ $title = printf "%s — %s" site.Title (T "tagline") }}{{ end -}}
+{{- $canonical := .Permalink -}}
+{{- if $isFallback }}{{ range .Translations }}{{ if eq .Lang hugo.Sites.Default.Language.Lang }}{{ $canonical = .Permalink }}{{ end }}{{ end }}{{ end -}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+<link rel="canonical" href="{{ $canonical }}">
+{{- range .AllTranslations }}
+{{- if not (partial "is-fallback.html" .) }}
+<link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}">
+{{- if eq .Lang hugo.Sites.Default.Language.Lang }}
+<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+{{- end }}
+{{- end }}
+{{- end }}
+<meta name="theme-color" content="#0a1a2f">
+<link rel="icon" href="{{ "favicon.png" | relURL }}" type="image/png">
+<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
+<link rel="preload" href="{{ "fonts/AveriaSerifLibre-Bold.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+{{ with resources.Get "css/main.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+{{- $img := resources.Get (strings.TrimPrefix "/" (.Params.image | default site.Params.image)) }}
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:locale" content="{{ site.Language.Lang }}">
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+{{- with $img }}{{ with .Fill "1200x630 jpg Smart q80" }}
+<meta property="og:image" content="{{ .Permalink }}">
+<meta name="twitter:card" content="summary_large_image">
+{{- end }}{{ end }}
+{{ partial "jsonld.html" . }}

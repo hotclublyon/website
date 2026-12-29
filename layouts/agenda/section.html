@@ -1,0 +1,46 @@
+{{ define "main" }}
+{{- $upcoming := partial "upcoming.html" . }}
+{{ partial "page-head.html" . }}
+<div class="wrap">
+  {{- with .Content }}<div class="prose intro">{{ . }}</div>{{ end }}
+
+  {{- $order := slice "jam" "jazz-actuel" "swing" "bop" "vocal" "groove" "monde" "big-band" "atelier" "hors-les-murs" "gratuit" "gratuit-adherents" "complet" }}
+  {{- $present := slice }}
+  {{- range $upcoming }}{{ range .Params.tags }}{{ $present = $present | append . }}{{ end }}{{ end }}
+  {{- $present = $present | uniq }}
+  {{- $tags := intersect $order $present | append (complement $order $present) }}
+  {{- if $upcoming }}
+  <div class="filters" data-filters hidden>
+    <span class="filters__label">{{ T "filter_label" }}</span>
+    <button type="button" class="chip" data-filter="" aria-pressed="true">{{ T "filter_all" }}</button>
+    {{- range $tags }}
+    <button type="button" class="chip" data-filter="{{ . }}" aria-pressed="false">{{ partial "tag-label.html" . }}</button>
+    {{- end }}
+  </div>
+  {{- $groups := $upcoming.GroupByDate "2006-01" "asc" }}
+  <nav class="months" aria-label="{{ T "months" }}">
+    {{- range $groups }}
+    <a href="#m-{{ .Key }}" data-month-link="{{ .Key }}">{{ (index .Pages 0).Date | time.Format "January" | strings.FirstUpper }}</a>
+    {{- end }}
+  </nav>
+  <div data-upcoming>
+    {{- range $groups }}
+    <section class="month" id="m-{{ .Key }}" data-month="{{ .Key }}">
+      <h2 class="rule">{{ (index .Pages 0).Date | time.Format "January 2006" | strings.FirstUpper }}</h2>
+      {{- range .Pages.ByDate }}
+      {{ partial "event-row.html" . }}
+      {{- end }}
+    </section>
+    {{- end }}
+    <p class="empty" data-empty hidden>{{ T "no_match" }}</p>
+  </div>
+  {{- else }}
+  <p class="empty">{{ T "no_events" }}</p>
+  {{- end }}
+
+  <p class="after-list">
+    {{ with site.GetPage "/concerts-passes" }}<a class="btn btn--line" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
+    {{ with .OutputFormats.Get "calendar" }}<a class="btn btn--line" href="{{ .RelPermalink }}">{{ partial "icon.html" "calendar" }}{{ T "calendar" }}</a>{{ end }}
+  </p>
+</div>
+{{ end }}

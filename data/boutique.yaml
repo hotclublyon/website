@@ -1,0 +1,17 @@
+# Articles de la boutique. Les photos sont dans assets/media/boutique/.
+- nom: { fr: "Sweat classique brodé", en: "Embroidered classic sweatshirt", es: "Sudadera clásica bordada" }
+  tailles: { fr: "Du S au XL", en: "S to XL", es: "De la S a la XL" }
+  prix: 32
+  image: /media/boutique/sweat.jpg
+- nom: { fr: "T-shirt classique brodé", en: "Embroidered classic T-shirt", es: "Camiseta clásica bordada" }
+  tailles: { fr: "Du S au XL", en: "S to XL", es: "De la S a la XL" }
+  prix: 20
+  image: /media/boutique/t-shirt.jpg
+- nom: { fr: "Bonnet classique brodé", en: "Embroidered classic beanie", es: "Gorro clásico bordado" }
+  tailles: { fr: "Taille unique", en: "One size", es: "Talla única" }
+  prix: 18
+  image: /media/boutique/bonnet.jpg
+- nom: { fr: "Casquette classique brodée", en: "Embroidered classic cap", es: "Gorra clásica bordada" }
+  tailles: { fr: "Taille unique", en: "One size", es: "Talla única" }
+  prix: 18
+  image: /media/boutique/casquette.jpg

@@ -1,0 +1,14 @@
+{{- /* Articles de la boutique (data/boutique.yaml). */ -}}
+{{- $lang := site.Language.Lang -}}
+<div class="products">
+  {{- range hugo.Data.boutique }}
+  <figure class="product">
+    {{ partial "img.html" (dict "src" .image "alt" (index .nom $lang | default .nom.fr) "ratio" 0.8 "widths" (slice 400 800) "sizes" "(min-width: 56em) 270px, 50vw") }}
+    <figcaption>
+      <strong>{{ index .nom $lang | default .nom.fr }}</strong>
+      <span>{{ index .tailles $lang | default .tailles.fr }}</span>
+      <span class="product__price">{{ .prix }} €</span>
+    </figcaption>
+  </figure>
+  {{- end }}
+</div>

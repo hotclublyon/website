@@ -1,0 +1,27 @@
+{{ define "main" }}
+{{- $mag := site.GetPage "/mag" }}
+<article class="wrap article">
+  <p class="crumb"><a href="{{ $mag.RelPermalink }}">← {{ $mag.LinkTitle }}</a></p>
+  <header class="article__head">
+    <p class="eyebrow"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>{{ with .Params.rubrique }} · {{ . }}{{ end }}</p>
+    <h1>{{ .Title }}</h1>
+    {{- with .Params.chapo }}<p class="lead">{{ . }}</p>{{ end }}
+  </header>
+  {{- with .Params.image }}
+  <div class="article__img">{{ partial "img.html" (dict "src" . "alt" "" "ratio" 2.0 "widths" (slice 480 800 1200) "sizes" "(min-width: 60em) 880px, 100vw" "eager" true) }}</div>
+  {{- end }}
+  {{- if partial "is-fallback.html" . }}<p class="notice">{{ T "only_french" }}</p>{{ end }}
+  <div class="prose prose--narrow"{{ if partial "is-fallback.html" . }} lang="fr"{{ end }}>
+    {{ .Content }}
+  </div>
+</article>
+{{- $others := first 3 (where $mag.RegularPages "RelPermalink" "ne" .RelPermalink) }}
+{{- with $others }}
+<section class="section">
+  <div class="wrap">
+    <h2 class="rule">{{ T "mag_more" }}</h2>
+    <div class="cards">{{ range . }}{{ partial "article-card.html" . }}{{ end }}</div>
+  </div>
+</section>
+{{- end }}
+{{ end }}

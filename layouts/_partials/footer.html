@@ -1,0 +1,55 @@
+<section class="newsletter" id="newsletter">
+  <div class="wrap newsletter__in">
+    <div>
+      <h2>{{ T "newsletter" }}</h2>
+      <p>{{ T "newsletter_text" }}</p>
+    </div>
+    <div class="newsletter__actions">
+      <a class="btn btn--gold" href="{{ partial "newsletter-url.html" . }}" rel="noopener">{{ partial "icon.html" "mail" }}{{ T "newsletter_cta" }}</a>
+      <ul class="social" aria-label="{{ T "follow" }}">
+        {{- range $name, $url := site.Params.social }}
+        <li><a href="{{ $url }}" rel="noopener me" aria-label="{{ $name | title }}">{{ partial "icon.html" $name }}</a></li>
+        {{- end }}
+      </ul>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="wrap site-footer__grid">
+    <div class="site-footer__about">
+      {{ with resources.Get "media/logo/logo-or.svg" }}<img src="{{ .RelPermalink }}" alt="Hot Club Jazz Lyon" width="79" height="120" loading="lazy">{{ end }}
+      <p>{{ T "footer_about" }}</p>
+    </div>
+    <div>
+      <h2>{{ T "contact" }}</h2>
+      <address>
+        Hot Club de Lyon<br>
+        {{ site.Params.adresse }}<br>
+        {{ site.Params.codePostal }} {{ site.Params.ville }}<br>
+        <a href="tel:{{ site.Params.telephoneIntl }}">{{ site.Params.telephone }}</a><br>
+        <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
+      </address>
+      <p><a href="{{ site.Params.carte }}" rel="noopener">{{ T "map" }} →</a></p>
+      <p class="muted">{{ T "access_text" }}</p>
+    </div>
+    {{- range slice (slice "programmation" "programme") (slice "club" "the_club") (slice "participer" "get_involved") }}
+    <nav aria-label="{{ T (index . 1) }}">
+      <h2>{{ T (index . 1) }}</h2>
+      <ul>
+        {{- range index site.Menus (index . 0) }}
+        <li><a href="{{ .URL }}">{{ with .Page }}{{ .LinkTitle }}{{ else }}{{ .Name }}{{ end }}</a></li>
+        {{- end }}
+      </ul>
+    </nav>
+    {{- end }}
+  </div>
+  <div class="wrap site-footer__legal">
+    <p>© {{ now.Year }} Hot Club de Lyon · {{ T "no_cookies" }}</p>
+    <ul>
+      {{- with site.GetPage "/infos" }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}
+      {{- range site.Menus.legal }}
+      <li><a href="{{ .URL }}">{{ with .Page }}{{ .LinkTitle }}{{ else }}{{ .Name }}{{ end }}</a></li>
+      {{- end }}
+    </ul>
+  </div>
+</footer>

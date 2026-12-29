@@ -1,0 +1,10 @@
+{{- $lang := site.Language.Lang -}}
+<div class="plans">
+  {{- range hugo.Data.tarifs.jam }}
+  <div class="plan">
+    <h3>{{ index .nom $lang | default .nom.fr }}</h3>
+    <p class="plan__price">{{ if .prix }}{{ .prix }} €{{ else }}{{ T "free" }}{{ end }}</p>
+    <p>{{ index .detail $lang | default .detail.fr }}</p>
+  </div>
+  {{- end }}
+</div>

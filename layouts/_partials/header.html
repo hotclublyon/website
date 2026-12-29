@@ -1,0 +1,30 @@
+<header class="site-header">
+  <div class="wrap site-header__in">
+    <a class="brand" href="{{ site.Home.RelPermalink }}" aria-label="{{ site.Title }} — {{ T "home" }}">
+      {{ with resources.Get "media/logo/monogramme-or.svg" }}<img src="{{ .RelPermalink }}" alt="" width="33" height="37">{{ end }}
+      <span class="brand__name">Hot Club <span>de Lyon</span></span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="{{ T "menu" }}">
+    <label for="nav-toggle" class="nav-btn" aria-hidden="true"><span></span><span></span><span></span></label>
+    <div class="nav">
+      <nav aria-label="{{ T "menu" }}">
+        <ul class="nav__list">
+          {{- $current := . }}
+          {{- range site.Menus.main }}
+          {{- $active := or ($current.IsMenuCurrent .Menu .) ($current.HasMenuCurrent .Menu .) (and .Page (or (eq $current .Page) ($current.IsDescendant .Page))) }}
+          <li><a href="{{ .URL }}"{{ if $active }} aria-current="{{ if eq $current .Page }}page{{ else }}true{{ end }}"{{ end }}>{{ with .Page }}{{ .LinkTitle }}{{ else }}{{ .Name }}{{ end }}</a></li>
+          {{- end }}
+        </ul>
+      </nav>
+      <div class="nav__cta">
+        {{ with site.GetPage "/billetterie" }}<a class="btn btn--ghost btn--sm" href="{{ .RelPermalink }}">{{ T "join" }}</a>{{ end }}
+        <a class="btn btn--gold btn--sm" href="{{ site.Params.billetterie }}" rel="noopener">{{ partial "icon.html" "ticket" }}{{ T "tickets" }}</a>
+      </div>
+      <ul class="langs" aria-label="{{ T "languages" }}">
+        {{- range .AllTranslations }}
+        <li><a href="{{ .RelPermalink }}" lang="{{ .Lang }}" hreflang="{{ .Lang }}" title="{{ .Language.Label }}"{{ if eq .Lang site.Language.Lang }} aria-current="true"{{ end }}>{{ .Lang | upper }}</a></li>
+        {{- end }}
+      </ul>
+    </div>
+  </div>
+</header>

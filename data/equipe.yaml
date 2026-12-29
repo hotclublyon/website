@@ -1,0 +1,21 @@
+# Équipe affichée sur la page « Le Hot Club ».
+- groupe: { fr: "Conseil d’administration", en: "Board", es: "Junta directiva" }
+  membres:
+    - nom: "Ludwig Laisné"
+      role: { fr: "Président", en: "President", es: "Presidencia" }
+    - nom: "Gilles Regal"
+      role: { fr: "Secrétaire", en: "Secretary", es: "Secretaría" }
+    - nom: "Jamel-Cédric Lema"
+      role: { fr: "Trésorier", en: "Treasurer", es: "Tesorería" }
+    - nom: "Martine Couttelin"
+      role: { fr: "Membre du conseil d’administration", en: "Board member", es: "Miembro de la junta directiva" }
+    - nom: "Adrien Bernet"
+      role: { fr: "Membre du conseil d’administration", en: "Board member", es: "Miembro de la junta directiva" }
+    - nom: "Marion Batard"
+      role: { fr: "Membre du conseil d’administration", en: "Board member", es: "Miembro de la junta directiva" }
+- groupe: { fr: "Équipe salariée", en: "Staff", es: "Equipo" }
+  membres:
+    - nom: "Barnabé Millat"
+      role: { fr: "Régisseur général et barman", en: "Stage manager and bar", es: "Regiduría general y bar" }
+    - nom: "Alice Padioleau"
+      role: { fr: "Administration, production et communication", en: "Administration, production and communication", es: "Administración, producción y comunicación" }

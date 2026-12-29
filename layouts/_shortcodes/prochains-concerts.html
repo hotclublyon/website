@@ -1,0 +1,12 @@
+{{- /* Prochains concerts portant une étiquette.  {{< prochains-concerts tag="jam" nombre="3" >}} */ -}}
+{{- $tag := .Get "tag" -}}
+{{- $n := int (.Get "nombre" | default 3) -}}
+{{- $list := slice -}}
+{{- range partial "upcoming.html" . }}{{ if or (not $tag) (in (.Params.tags | default slice) $tag) }}{{ $list = $list | append . }}{{ end }}{{ end -}}
+{{- with first $n $list }}
+<div class="tickets tickets--3" data-upcoming>
+  {{- range . }}
+  {{ partial "ticket.html" . }}
+  {{- end }}
+</div>
+{{- end }}

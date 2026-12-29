@@ -1,0 +1,14 @@
+<div class="tiles">
+  {{- with site.GetPage "/le-hot-club" }}
+  <a class="tile" href="{{ .RelPermalink }}">
+    {{ partial "img.html" (dict "src" "/media/club/salle-voutee.jpg" "alt" "" "ratio" 2.2 "widths" (slice 600 1000) "sizes" "(min-width: 48em) 50vw, 100vw") }}
+    <span class="tile__text"><strong>{{ T "discover_venue" }}</strong><span>{{ T "discover_venue_text" }}</span></span>
+  </a>
+  {{- end }}
+  {{- with site.GetPage "/billetterie" }}
+  <a class="tile" href="{{ .RelPermalink }}">
+    {{ partial "img.html" (dict "src" "/media/club/scene-concert.jpg" "alt" "" "ratio" 2.2 "widths" (slice 600 1000) "sizes" "(min-width: 48em) 50vw, 100vw") }}
+    <span class="tile__text"><strong>{{ T "become_member" }}</strong><span>{{ T "become_member_text" }}</span></span>
+  </a>
+  {{- end }}
+</div>

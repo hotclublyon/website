@@ -1,0 +1,3 @@
+{{- $external := or (strings.HasPrefix .Destination "http") (strings.HasPrefix .Destination "//") -}}
+<a href="{{ partial "href.html" .Destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $external }} rel="noopener"{{ end }}>{{ .Text }}</a>
+{{- /**/ -}}

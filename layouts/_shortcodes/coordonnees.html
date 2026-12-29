@@ -1,0 +1,8 @@
+{{- /* Bloc adresse / contact, à partir des paramètres de hugo.toml. */ -}}
+<address class="contact-card">
+  <strong>Hot Club de Lyon</strong><br>
+  {{ site.Params.adresse }}, {{ site.Params.codePostal }} {{ site.Params.ville }}<br>
+  <a href="tel:{{ site.Params.telephoneIntl }}">{{ site.Params.telephone }}</a><br>
+  <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a><br>
+  <a href="{{ site.Params.carte }}" rel="noopener">{{ T "map" }} →</a>
+</address>

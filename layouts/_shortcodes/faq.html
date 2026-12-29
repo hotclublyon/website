@@ -1,0 +1,5 @@
+{{- /* Question / réponse repliable.  {{< faq "Ma question ?" "ancre-facultative" >}} Réponse en Markdown {{< /faq >}} */ -}}
+<details class="faq"{{ with .Get 1 }} id="{{ . }}"{{ end }}>
+  <summary>{{ .Get 0 }}</summary>
+  <div class="faq__body">{{ .Inner | .Page.RenderString (dict "display" "block") }}</div>
+</details>

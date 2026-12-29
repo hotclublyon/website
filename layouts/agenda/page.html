@@ -1,0 +1,111 @@
+{{ define "bodyclass" }}is-event{{ end }}
+{{ define "main" }}
+{{- $today := time.AsTime ((now | time.In "Europe/Paris").Format "2006-01-02") }}
+{{- $past := lt .Date $today }}
+{{- $tags := .Params.tags | default slice }}
+{{- $full := in $tags "complet" }}
+{{- $heure := .Params.heure }}
+{{- $agenda := site.GetPage "/agenda" }}
+<div class="wrap event-page">
+  <p class="crumb"><a href="{{ $agenda.RelPermalink }}">← {{ $agenda.LinkTitle }}</a></p>
+  <div class="event-page__grid">
+    <div class="event-page__main">
+      {{- with .Params.image }}
+      <div class="event-page__img">{{ partial "img.html" (dict "src" . "alt" $.Title "widths" (slice 480 800 1200) "sizes" "(min-width: 60em) 720px, 100vw" "eager" true) }}</div>
+      {{- end }}
+      <header class="event-page__head">
+        <p class="eyebrow">{{ with .Params.genre }}{{ . }}{{ else }}{{ T "concert" }}{{ end }}</p>
+        <h1>{{ .Title }}</h1>
+        {{- with .Params.soustitre }}<p class="lead">{{ . }}</p>{{ end }}
+        {{- with .Params.accroche }}<p class="lead">{{ . }}</p>{{ end }}
+      </header>
+      {{- if partial "is-fallback.html" . }}<p class="notice">{{ T "only_french" }}</p>{{ end }}
+      <div class="prose"{{ if partial "is-fallback.html" . }} lang="fr"{{ end }}>
+        {{ .Content }}
+      </div>
+      {{- with .Params.video }}
+      {{- $embed := "" }}
+      {{- with findRESubmatch `(?:youtube\.com/watch\?v=|youtu\.be/)([\w-]{6,})` . 1 }}{{ $embed = printf "https://www.youtube-nocookie.com/embed/%s?autoplay=1&rel=0" (index (index . 0) 1) }}{{ end }}
+      {{- with findRESubmatch `vimeo\.com/(\d+)` . 1 }}{{ $embed = printf "https://player.vimeo.com/video/%s?autoplay=1&dnt=1" (index (index . 0) 1) }}{{ end }}
+      <div class="video">
+        <a class="video__facade" href="{{ . }}" rel="noopener"{{ with $embed }} data-video="{{ . }}"{{ end }} data-title="{{ $.Title }}">
+          {{- with $.Params.image }}{{ partial "img.html" (dict "src" . "alt" "" "ratio" 1.7778 "widths" (slice 480 800) "sizes" "(min-width: 60em) 720px, 100vw") }}{{ end }}
+          <span class="video__play">{{ partial "icon.html" "play" }}{{ T "watch_video" }}</span>
+        </a>
+        <p class="muted small">{{ T "video_notice" }}</p>
+      </div>
+      {{- end }}
+      {{- with .Params.liens }}
+      <p class="links">{{ range . }}<a href="{{ . }}" rel="noopener">{{ (urls.Parse .).Hostname | strings.TrimPrefix "www." }}</a>{{ end }}</p>
+      {{- end }}
+    </div>
+
+    <aside class="event-page__side">
+      <div class="stub">
+        <p class="stub__date"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_full" | strings.FirstUpper }}</time></p>
+        {{- with $heure }}<p class="stub__time">{{ . }}</p>{{ end }}
+        <p class="stub__title">{{ .Title }}</p>
+        {{- with $tags }}<p class="pills">{{ range . }}<span class="pill{{ if eq . "complet" }} pill--full{{ end }}">{{ partial "tag-label.html" . }}</span>{{ end }}</p>{{ end }}
+
+        {{- with .Params.musiciens }}
+        <h2>{{ T "lineup" }}</h2>
+        <ul class="lineup">
+          {{- range . }}
+          {{- $parts := split . ":" }}
+          <li>{{ if gt (len $parts) 1 }}<strong>{{ trim (index $parts 0) " " }}</strong> <span>{{ trim (delimit (after 1 $parts) ":") " " }}</span>{{ else }}<strong>{{ . }}</strong>{{ end }}</li>
+          {{- end }}
+        </ul>
+        {{- end }}
+
+        <h2>{{ T "practical" }}</h2>
+        <ul class="facts">
+          {{- with .Params.tarif }}<li><strong>{{ T "price" }}{{ with $.Params.gamme }} ({{ T "range" }} {{ . | lower }}){{ end }}</strong> {{ . }}</li>{{ end }}
+          {{- if not $past }}
+          {{- with $heure }}<li><strong>{{ T "starts_at" }}</strong> {{ . }}</li>{{ end }}
+          {{- if and $heure (not (findRE `(?i)ouverture des portes` (delimit (.Params.infos | default slice) " "))) }}<li>{{ T "doors" }}</li>{{ end }}
+          {{- end }}
+          {{- range .Params.infos }}<li lang="fr">{{ . }}</li>{{ end }}
+          <li>{{ site.Params.adresse }}, {{ site.Params.codePostal }} {{ site.Params.ville }}</li>
+        </ul>
+
+        <div class="stub__cta">
+          {{- if $past }}
+          <p class="stub__past">{{ T "past_concert" }}</p>
+          {{- else if $full }}
+          <span class="btn btn--disabled btn--block">{{ T "sold_out" }}</span>
+          {{- else }}
+          <a class="btn btn--navy btn--block" href="{{ .Params.billetterie | default site.Params.billetterie }}" rel="noopener">{{ partial "icon.html" "ticket" }}{{ T "book_now" }}</a>
+          {{- end }}
+          <a class="btn btn--line btn--block" href="{{ $agenda.RelPermalink }}">{{ T "all_programme" }}</a>
+          <a class="btn btn--line btn--block" href="{{ partial "newsletter-url.html" . }}" rel="noopener">{{ T "newsletter_cta" }}</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  {{- $upcoming := where (partial "upcoming.html" .) "RelPermalink" "ne" .RelPermalink }}
+  {{- $month := .Date.Format "2006-01" }}
+  {{- $same := slice }}
+  {{- range $upcoming }}{{ if eq (.Date.Format "2006-01") $month }}{{ $same = $same | append . }}{{ end }}{{ end }}
+  {{- $others := first 3 $same }}
+  {{- $heading := T "other_concerts_month" }}
+  {{- if lt (len $others) 3 }}{{ $others = first 3 $upcoming }}{{ $heading = T "next_concerts" }}{{ end }}
+  {{- with $others }}
+  <section class="section section--flush">
+    <h2 class="rule">{{ $heading }}</h2>
+    <div class="tickets tickets--3" data-upcoming>
+      {{- range . }}
+      {{ partial "ticket.html" . }}
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+  {{ partial "cta-tiles.html" . }}
+</div>
+{{- if not (or $past $full) }}
+<div class="bookbar">
+  <span>{{ .Date | time.Format "Mon 2 Jan" | strings.FirstUpper }}{{ with $heure }} · {{ . }}{{ end }}</span>
+  <a class="btn btn--gold btn--sm" href="{{ .Params.billetterie | default site.Params.billetterie }}" rel="noopener">{{ partial "icon.html" "ticket" }}{{ T "book" }}</a>
+</div>
+{{- end }}
+{{ end }}

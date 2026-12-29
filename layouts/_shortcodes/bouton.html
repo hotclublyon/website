@@ -1,0 +1,7 @@
+{{- /* Bouton.  {{< bouton texte="Réserver" lien="/billetterie/" >}}  ou  lien="https://…"  ou  param="billetterie" (lien défini dans hugo.toml).  style="ligne" pour un bouton secondaire. */ -}}
+{{- $href := "" -}}
+{{- with .Get "param" }}{{ $href = index site.Params . }}{{ end -}}
+{{- with .Get "lien" }}{{ $href = partial "href.html" . }}{{ end -}}
+{{- $style := cond (eq (.Get "style") "ligne") "btn--line" "btn--navy" -}}
+<a class="btn {{ $style }}" href="{{ $href | safeURL }}"{{ if strings.HasPrefix $href "http" }} rel="noopener"{{ end }}>{{ with .Get "icone" }}{{ partial "icon.html" . }}{{ end }}{{ .Get "texte" }}</a>
+{{- /**/ -}}

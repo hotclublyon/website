@@ -1,0 +1,22 @@
+{{- /* Logos des partenaires (data/partenaires.yaml). compact = une seule rangée, sans titres. */ -}}
+{{- $groups := hugo.Data.partenaires -}}
+{{- if .compact -}}
+  {{- $all := slice -}}
+  {{- range $groups }}{{ $all = $all | append .membres }}{{ end -}}
+  {{- $groups = slice (dict "membres" $all) -}}
+{{- end -}}
+{{- range $groups }}
+{{- with .titre }}<h2 class="rule">{{ index . site.Language.Lang | default .fr }}</h2>{{ end }}
+<ul class="logos{{ if $.compact }} logos--compact{{ end }}">
+  {{- range .membres }}
+  {{- $nom := .nom }}
+  {{- $logo := false }}{{ with .logo }}{{ $logo = resources.Get (strings.TrimPrefix "/" .) }}{{ end }}
+  <li>
+    <a href="{{ .url }}" rel="noopener" title="{{ $nom }}">
+      {{- if $logo }}{{ with $logo.Resize "320x webp" }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="{{ $nom }}" loading="lazy">{{ end }}
+      {{- else }}<span>{{ $nom }}</span>{{ end -}}
+    </a>
+  </li>
+  {{- end }}
+</ul>
+{{- end }}

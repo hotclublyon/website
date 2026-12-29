@@ -1,0 +1,29 @@
+{{- /* Ligne de la page Programmation. */ -}}
+{{- $tags := .Params.tags | default slice -}}
+{{- $full := in $tags "complet" -}}
+<article class="event{{ if $full }} is-full{{ end }}" data-date="{{ .Date.Format "2006-01-02" }}" data-tags="{{ delimit $tags " " }}">
+  <a class="event__img" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">
+    {{- with .Params.image }}{{ partial "img.html" (dict "src" . "alt" "" "ratio" 1.5 "widths" (slice 360 720) "sizes" "(min-width: 48em) 300px, 100vw") }}{{ end -}}
+  </a>
+  <div class="event__body">
+    <p class="event__when">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_full" | strings.FirstUpper }}</time>
+      {{ with .Params.heure }}<span>{{ . }}</span>{{ end }}
+    </p>
+    <h3 class="event__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    {{- with .Params.soustitre }}<p class="event__sub">{{ . }}</p>{{ end }}
+    {{- with .Params.genre }}<p class="event__genre">{{ . }}</p>{{ end }}
+    <p class="pills">
+      {{- range $tags }}<span class="pill{{ if eq . "complet" }} pill--full{{ end }}">{{ partial "tag-label.html" . }}</span>{{ end -}}
+      {{- with .Params.tarif }}<span class="pill pill--price">{{ . }}</span>{{ end -}}
+    </p>
+  </div>
+  <div class="event__cta">
+    {{- if $full }}
+    <span class="btn btn--disabled">{{ T "sold_out" }}</span>
+    {{- else }}
+    <a class="btn btn--gold" href="{{ .Params.billetterie | default site.Params.billetterie }}" rel="noopener">{{ partial "icon.html" "ticket" }}{{ T "book" }}<span class="sr-only"> : {{ .Title }}</span></a>
+    {{- end }}
+    <a class="btn btn--line" href="{{ .RelPermalink }}">{{ T "details" }}<span class="sr-only"> : {{ .Title }}</span></a>
+  </div>
+</article>

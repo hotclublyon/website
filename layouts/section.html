@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+{{- with .Params.image }}
+<div class="wrap page-banner">{{ partial "img.html" (dict "src" . "alt" "" "ratio" 2.6 "widths" (slice 640 1000 1200 1600) "sizes" "(min-width: 75em) 1160px, 100vw" "eager" true) }}</div>
+{{- end }}
+<div class="wrap">
+  <div class="prose"{{ if partial "is-fallback.html" . }} lang="fr"{{ end }}>
+    {{ .Content }}
+  </div>
+</div>
+{{ end }}

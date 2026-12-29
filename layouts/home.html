@@ -1,0 +1,95 @@
+{{ define "bodyclass" }}is-home{{ end }}
+{{ define "main" }}
+{{- $upcoming := partial "upcoming.html" . }}
+<section class="hero">
+  <div class="hero__media">
+    {{ partial "img.html" (dict "src" (.Params.hero.image | default "/media/club/scene-concert.jpg") "alt" "" "widths" (slice 640 1000 1200 1600) "sizes" "100vw" "eager" true) }}
+  </div>
+  <div class="wrap hero__in">
+    <p class="eyebrow">{{ .Params.hero.surtitre }}</p>
+    <h1>{{ .Params.hero.titre }}</h1>
+    <p class="hero__text">{{ .Params.hero.texte }}</p>
+    <p class="hero__cta">
+      {{ with site.GetPage "/agenda" }}<a class="btn btn--gold" href="{{ .RelPermalink }}">{{ T "all_programme" }}</a>{{ end }}
+      <a class="btn btn--ghost" href="{{ site.Params.billetterie }}" rel="noopener">{{ partial "icon.html" "ticket" }}{{ T "tickets" }}</a>
+    </p>
+  </div>
+</section>
+
+{{- with hugo.Data.bandeau }}
+<div class="ticker" role="marquee" aria-label="{{ T "practical" }}">
+  <div class="ticker__track">
+    {{- range $i := slice 0 1 }}
+    <ul{{ if $i }} aria-hidden="true"{{ end }}>
+      {{- range hugo.Data.bandeau }}
+      <li>{{ index . site.Language.Lang | default .fr }}</li>
+      {{- end }}
+    </ul>
+    {{- end }}
+  </div>
+</div>
+{{- end }}
+
+<section class="section">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 class="rule">{{ T "upcoming" }}</h2>
+      {{ with site.GetPage "/agenda" }}<a class="more" href="{{ .RelPermalink }}">{{ T "all_programme" }} {{ partial "icon.html" "arrow" }}</a>{{ end }}
+    </div>
+    {{- if $upcoming }}
+    <div class="tickets" data-upcoming>
+      {{- range first 6 $upcoming }}
+      {{ partial "ticket.html" . }}
+      {{- end }}
+    </div>
+    {{- else }}
+    <p class="empty">{{ T "no_events" }}</p>
+    {{- end }}
+  </div>
+</section>
+
+<section class="section section--dark club">
+  <div class="wrap club__in">
+    <div class="club__img">
+      {{ partial "img.html" (dict "src" "/media/club/salle-voutee.jpg" "alt" (T "alt_room") "ratio" 1.25 "widths" (slice 480 800 1200) "sizes" "(min-width: 56em) 45vw, 100vw") }}
+    </div>
+    <div class="club__text prose">
+      <p class="eyebrow">{{ T "the_club" }}</p>
+      <h2>{{ .Params.club.titre }}</h2>
+      {{ .Content }}
+      {{- with .Params.club.citation }}
+      <blockquote><p>{{ . }}</p>{{ with $.Params.club.auteur }}<footer>{{ . }}</footer>{{ end }}</blockquote>
+      {{- end }}
+      <p>{{ with site.GetPage "/le-hot-club" }}<a class="btn btn--gold" href="{{ .RelPermalink }}">{{ T "discover_venue" }}</a>{{ end }}
+      <a class="btn btn--ghost" href="{{ site.Params.avisGoogle }}" rel="noopener">{{ T "reviews" }}</a></p>
+    </div>
+  </div>
+</section>
+
+{{- $mag := first 3 (where site.RegularPages "Section" "mag") }}
+{{- with $mag }}
+<section class="section">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 class="rule">{{ T "mag" }}</h2>
+      {{ with site.GetPage "/mag" }}<a class="more" href="{{ .RelPermalink }}">{{ T "mag_all" }} {{ partial "icon.html" "arrow" }}</a>{{ end }}
+    </div>
+    <div class="cards">
+      {{- range $mag }}
+      {{ partial "article-card.html" . }}
+      {{- end }}
+    </div>
+  </div>
+</section>
+{{- end }}
+
+<section class="section section--tint">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 class="rule">{{ T "partners" }}</h2>
+      {{ with site.GetPage "/partenaires" }}<a class="more" href="{{ .RelPermalink }}">{{ T "partners_all" }} {{ partial "icon.html" "arrow" }}</a>{{ end }}
+    </div>
+    {{ partial "partner-logos.html" (dict "compact" true) }}
+  </div>
+</section>
+{{ end }}

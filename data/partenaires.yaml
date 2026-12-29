@@ -1,0 +1,25 @@
+# Partenaires. Les logos sont dans assets/media/partenaires/ ; sans logo, le nom est affiché.
+- titre: { fr: "Partenaires institutionnels", en: "Public partners", es: "Socios institucionales" }
+  membres:
+    - { nom: "DRAC Auvergne-Rhône-Alpes", url: "https://www.culture.gouv.fr/Regions/Drac-Auvergne-Rhone-Alpes", logo: /media/partenaires/drac.png }
+    - { nom: "Région Auvergne-Rhône-Alpes", url: "https://www.auvergnerhonealpes.fr/", logo: /media/partenaires/region.png }
+    - { nom: "Métropole de Lyon", url: "https://www.grandlyon.com/", logo: /media/partenaires/metropole.png }
+    - { nom: "Ville de Lyon", url: "https://www.lyon.fr/", logo: /media/partenaires/ville-lyon.jpg }
+    - { nom: "ONLYLYON", url: "https://www.onlylyon.com/", logo: /media/partenaires/onlylyon.png }
+    - { nom: "Centre national de la musique", url: "https://cnm.fr/", logo: /media/partenaires/cnm.png }
+    - { nom: "SPEDIDAM", url: "https://www.spedidam.fr/", logo: /media/partenaires/spedidam.png }
+- titre: { fr: "Partenaires privés", en: "Private partners", es: "Socios privados" }
+  membres:
+    - { nom: "Pianos Lyon", url: "https://www.pianos-lyon.com/", logo: /media/partenaires/pianos-lyon.png }
+    - { nom: "Grand Hôtel des Terreaux", url: "https://www.hotel-lyon-grandhoteldesterreaux.fr/" }
+    - { nom: "Lyon Drum Store", url: "https://www.facebook.com/lyondrumstore/", logo: /media/partenaires/lyon-drum-store.png }
+    - { nom: "ASBA Drums", url: "https://www.asbadrums.com/", logo: /media/partenaires/asba.png }
+- titre: { fr: "Écoles de musique partenaires", en: "Partner music schools", es: "Escuelas de música asociadas" }
+  membres:
+    - { nom: "ENM de Villeurbanne", url: "http://www.enm-villeurbanne.fr/", logo: /media/partenaires/enm-villeurbanne.jpg }
+    - { nom: "Conservatoire de Lyon", url: "http://www.conservatoire-lyon.fr/", logo: /media/partenaires/conservatoire-lyon.jpg }
+- titre: { fr: "Réseaux", en: "Networks", es: "Redes" }
+  membres:
+    - { nom: "Grand Bureau", url: "http://grandbureau.fr/", logo: /media/partenaires/grand-bureau.png }
+    - { nom: "JAZZ(s)RA", url: "http://www.jazzsra.fr/", logo: /media/partenaires/jazzra.jpg }
+    - { nom: "SMA — Syndicat des musiques actuelles", url: "https://www.sma-syndicat.org/", logo: /media/partenaires/sma.jpeg }

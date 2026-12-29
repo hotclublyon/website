@@ -1,0 +1,36 @@
+{{- $venue := dict
+  "@type" "MusicVenue"
+  "name" "Hot Club de Lyon"
+  "url" site.Home.Permalink
+  "telephone" site.Params.telephoneIntl
+  "email" site.Params.email
+  "address" (dict "@type" "PostalAddress" "streetAddress" site.Params.adresse "postalCode" site.Params.codePostal "addressLocality" site.Params.ville "addressCountry" "FR")
+-}}
+{{- if .IsHome -}}
+  {{- $same := slice -}}{{ range site.Params.social }}{{ $same = $same | append . }}{{ end -}}
+  {{- $data := merge $venue (dict "@context" "https://schema.org" "description" site.Params.description "foundingDate" "1948" "sameAs" $same) -}}
+<script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
+{{- else if and .IsPage (eq .Section "agenda") -}}
+  {{- $start := .Date.Format "2006-01-02" -}}
+  {{- with .Params.heure }}{{ $start = (printf "%sT%s:00" $start (replace . "h" ":") | time.AsTime).Format "2006-01-02T15:04:05-07:00" }}{{ end -}}
+  {{- $data := dict
+    "@context" "https://schema.org"
+    "@type" "MusicEvent"
+    "name" .Title
+    "startDate" $start
+    "eventAttendanceMode" "https://schema.org/OfflineEventAttendanceMode"
+    "eventStatus" "https://schema.org/EventScheduled"
+    "location" $venue
+    "organizer" (dict "@type" "Organization" "name" "Hot Club de Lyon" "url" site.Home.Permalink)
+    "description" (partial "description.html" .)
+    "url" .Permalink
+  -}}
+  {{- with .Params.image }}{{ with resources.Get (strings.TrimPrefix "/" .) }}{{ with .Fill "1200x675 jpg Smart q80" }}{{ $data = merge $data (dict "image" (slice .Permalink)) }}{{ end }}{{ end }}{{ end -}}
+  {{- $performers := slice -}}
+  {{- range .Params.musiciens }}{{ $performers = $performers | append (dict "@type" "Person" "name" (trim (index (split . ":") 0) " ")) }}{{ end -}}
+  {{- with $performers }}{{ $data = merge $data (dict "performer" .) }}{{ end -}}
+  {{- if and (ge .Date (time.AsTime (now.Format "2006-01-02"))) (not (in .Params.tags "complet")) -}}
+    {{- $data = merge $data (dict "offers" (dict "@type" "Offer" "url" (.Params.billetterie | default site.Params.billetterie) "availability" "https://schema.org/InStock" "priceCurrency" "EUR")) -}}
+  {{- end -}}
+<script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
+{{- end -}}

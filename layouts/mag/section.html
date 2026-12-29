@@ -1,0 +1,13 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+<div class="wrap">
+  {{- with .Content }}<div class="prose intro">{{ . }}</div>{{ end }}
+  {{- $paginator := .Paginate .RegularPages 12 }}
+  <div class="cards">
+    {{- range $paginator.Pages }}
+    {{ partial "article-card.html" . }}
+    {{- end }}
+  </div>
+  {{ partial "pagination.html" . }}
+</div>
+{{ end }}

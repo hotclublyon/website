@@ -1,0 +1,14 @@
+{{- /* Équipe (data/equipe.yaml). */ -}}
+{{- $lang := site.Language.Lang -}}
+<div class="team">
+  {{- range hugo.Data.equipe }}
+  <div>
+    <h3>{{ index .groupe $lang | default .groupe.fr }}</h3>
+    <ul>
+      {{- range .membres }}
+      <li><strong>{{ .nom }}</strong> <span>{{ index .role $lang | default .role.fr }}</span></li>
+      {{- end }}
+    </ul>
+  </div>
+  {{- end }}
+</div>

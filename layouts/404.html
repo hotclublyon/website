@@ -1,0 +1,4 @@
+{{ define "main" }}
+<header class="page-head"><div class="wrap"><p class="eyebrow">404</p><h1>{{ T "not_found" }}</h1><p class="lead">{{ T "not_found_text" }}</p></div></header>
+<div class="wrap"><p><a class="btn btn--navy" href="{{ site.Home.RelPermalink }}">{{ T "home" }}</a> {{ with site.GetPage "/agenda" }}<a class="btn btn--line" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</p></div>
+{{ end }}

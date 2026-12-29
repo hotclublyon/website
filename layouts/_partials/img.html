@@ -1,0 +1,29 @@
+{{- /* Image adaptative en WebP. Paramètres : src (chemin /media/…) ou res, alt, sizes, widths, ratio (largeur/hauteur), class, eager. */ -}}
+{{- $r := .res -}}
+{{- if not $r }}{{ with .src }}{{ $r = resources.Get (strings.TrimPrefix "/" .) }}{{ end }}{{ end -}}
+{{- with $r -}}
+  {{- $alt := $.alt | default "" -}}
+  {{- $loading := cond (eq $.eager true) "eager" "lazy" -}}
+  {{- if in (slice "svg" "gif") .MediaType.SubType -}}
+    <img src="{{ .RelPermalink }}" alt="{{ $alt }}" loading="{{ $loading }}"{{ with $.class }} class="{{ . }}"{{ end }}>
+  {{- else -}}
+    {{- $widths := $.widths | default (slice 480 800 1200) -}}
+    {{- $usable := slice -}}
+    {{- range $widths }}{{ if le . $r.Width }}{{ $usable = $usable | append . }}{{ end }}{{ end -}}
+    {{- if not $usable }}{{ $usable = slice $r.Width }}{{ end -}}
+    {{- $variants := slice -}}
+    {{- range $w := $usable -}}
+      {{- if $.ratio -}}
+        {{- $h := int (math.Round (div (float $w) $.ratio)) -}}
+        {{- $variants = $variants | append ($r.Fill (printf "%dx%d webp %s" $w $h (cond (gt $r.Height $r.Width) "Top" "Smart"))) -}}
+      {{- else -}}
+        {{- $variants = $variants | append ($r.Resize (printf "%dx webp" $w)) -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $srcset := slice -}}
+    {{- range $variants }}{{ $srcset = $srcset | append (printf "%s %dw" .RelPermalink .Width) }}{{ end -}}
+    {{- $main := index $variants (sub (len $variants) 1) -}}
+    {{- $fallback := index $variants (cond (gt (len $variants) 1) 1 0) -}}
+    <img src="{{ $fallback.RelPermalink }}" srcset="{{ delimit $srcset ", " }}" sizes="{{ $.sizes | default "100vw" }}" width="{{ $main.Width }}" height="{{ $main.Height }}" alt="{{ $alt }}" loading="{{ $loading }}" decoding="async"{{ if eq $.eager true }} fetchpriority="high"{{ end }}{{ with $.class }} class="{{ . }}"{{ end }}>
+  {{- end -}}
+{{- end -}}

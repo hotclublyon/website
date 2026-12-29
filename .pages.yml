@@ -1,0 +1,108 @@
+# Interface d'édition Pages CMS (https://app.pagescms.org) : aucun code à toucher.
+media:
+  - name: concerts
+    label: Photos des concerts
+    rename: safe
+    input: assets/media/concerts
+    output: /media/concerts
+  - name: images
+    label: Toutes les images
+    rename: safe
+    input: assets/media
+    output: /media
+
+i18n:
+  default: fr
+  locales: [fr, en, es]
+
+settings:
+  content:
+    merge: true      # conserve les champs non affichés dans l'interface (anciennes adresses, etc.)
+
+content:
+  - name: concerts
+    label: Concerts
+    type: collection
+    path: content/agenda
+    filename: "/{fields.date}-{primary}.md"
+    i18n:
+      scheme: files
+      path: { type: filename, position: suffix, separator: ".", default: omit }
+    exclude: [_index.md, _index.en.md, _index.es.md]
+    view:
+      fields: [title, date, genre]
+      primary: title
+      sort: [date, title]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Titre, type: string, required: true }
+      - { name: soustitre, label: Sous-titre, type: string }
+      - { name: date, label: Date, type: date, required: true }
+      - { name: heure, label: Heure (ex. 20h30), type: string, default: 20h30 }
+      - { name: genre, label: Style affiché, type: string }
+      - name: tags
+        label: Filtres
+        type: select
+        options:
+          multiple: true
+          values:
+            - { value: jam, label: Jam session }
+            - { value: jazz-actuel, label: Jazz actuel }
+            - { value: swing, label: Swing & New Orleans }
+            - { value: bop, label: Bop }
+            - { value: vocal, label: Jazz vocal }
+            - { value: groove, label: Groove & fusion }
+            - { value: monde, label: Jazz du monde }
+            - { value: big-band, label: Big band }
+            - { value: atelier, label: Atelier / rencontre }
+            - { value: hors-les-murs, label: Hors les murs }
+            - { value: gratuit, label: Gratuit }
+            - { value: gratuit-adherents, label: Gratuit adhérents }
+            - { value: complet, label: COMPLET }
+      - { name: image, label: Photo, type: image, options: { media: concerts } }
+      - { name: billetterie, label: Lien de réservation, type: string }
+      - { name: gamme, label: Gamme tarifaire, type: string }
+      - { name: tarif, label: Tarif, type: string }
+      - { name: musiciens, label: "Musiciens (Nom : instrument)", type: string, list: true }
+      - { name: infos, label: Infos pratiques, type: string, list: true }
+      - { name: video, label: Lien YouTube ou Vimeo, type: string }
+      - { name: liens, label: Liens de l'artiste, type: string, list: true }
+      - { name: body, label: Présentation, type: rich-text }
+
+  - name: mag
+    label: Le Mag
+    type: collection
+    path: content/mag
+    filename: "/{fields.date}-{primary}.md"
+    i18n:
+      scheme: files
+      path: { type: filename, position: suffix, separator: ".", default: omit }
+    exclude: [_index.md, _index.en.md, _index.es.md]
+    view:
+      fields: [title, date, rubrique]
+      primary: title
+      sort: [date, title]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Titre, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - { name: rubrique, label: Rubrique, type: string }
+      - { name: chapo, label: Résumé, type: text }
+      - { name: image, label: Image, type: image, options: { media: images } }
+      - { name: body, label: Texte, type: rich-text }
+
+  - name: pages
+    label: Pages
+    type: collection
+    path: content
+    filename: "{primary}.md"
+    subfolders: false
+    exclude: [_index.md, _index.en.md, _index.es.md]
+    i18n:
+      scheme: files
+      path: { type: filename, position: suffix, separator: ".", default: omit }
+    fields:
+      - { name: title, label: Titre, type: string, required: true }
+      - { name: chapo, label: Introduction, type: text }
+      - { name: image, label: Bandeau, type: image, options: { media: images } }
+      - { name: body, label: Texte, type: rich-text, options: { preserve: [hugo-shortcodes] } }
