@@ -6,7 +6,10 @@
     <h3>{{ index .groupe $lang | default .groupe.fr }}</h3>
     <ul>
       {{- range .membres }}
-      <li><strong>{{ .nom }}</strong> <span>{{ index .role $lang | default .role.fr }}</span></li>
+      <li>
+        {{- with .photo }}{{ partial "img.html" (dict "src" . "alt" "" "widths" (slice 120 240 360) "sizes" "88px" "ratio" 1.0) }}{{ end }}
+        <div><strong>{{ .nom }}</strong> <span>{{ index .role $lang | default .role.fr }}</span>{{ with .bio }}{{ with index . $lang }}<p>{{ . }}</p>{{ end }}{{ end }}</div>
+      </li>
       {{- end }}
     </ul>
   </div>
