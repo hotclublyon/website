@@ -20,11 +20,14 @@
         {{ with site.GetPage "/billetterie" }}<a class="btn btn--ghost btn--sm" href="{{ .RelPermalink }}">{{ T "join" }}</a>{{ end }}
         <a class="btn btn--gold btn--sm" href="{{ site.Params.billetterie }}" rel="noopener">{{ partial "icon.html" "ticket" }}{{ T "tickets" }}</a>
       </div>
-      <ul class="langs" aria-label="{{ T "languages" }}">
-        {{- range .AllTranslations }}
-        <li><a href="{{ .RelPermalink }}" lang="{{ .Lang }}" hreflang="{{ .Lang }}" title="{{ .Language.Label }}"{{ if eq .Lang site.Language.Lang }} aria-current="true"{{ end }}>{{ .Lang | upper }}</a></li>
-        {{- end }}
-      </ul>
+      <details class="langs">
+        <summary aria-label="{{ T "languages" }} : {{ site.Language.Label }}">{{ site.Language.Label }}</summary>
+        <ul>
+          {{- range .AllTranslations }}
+          <li><a href="{{ .RelPermalink }}" lang="{{ .Language.Locale }}" hreflang="{{ .Language.Locale }}"{{ if eq .Lang site.Language.Lang }} aria-current="true"{{ end }}>{{ .Language.Label }}</a></li>
+          {{- end }}
+        </ul>
+      </details>
     </div>
   </div>
 </header>

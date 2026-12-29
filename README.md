@@ -1,6 +1,6 @@
 # Site du Hot Club de Lyon
 
-Site statique construit avec [Hugo](https://gohugo.io/), publié sur GitHub Pages. Trois langues (français, anglais, espagnol), aucun cookie, aucune ressource chargée depuis un autre site.
+Site statique construit avec [Hugo](https://gohugo.io/), publié sur GitHub Pages. Six langues (français, anglais, espagnol, portugais du Brésil, chinois simplifié, japonais), aucun cookie, aucune ressource chargée depuis un autre site.
 
 ## Ajouter un concert
 
@@ -44,12 +44,12 @@ Présentation du concert.
 | Adhésions, abonnements, prix des jams | `data/tarifs.yaml` |
 | Équipe, partenaires, boutique | `data/equipe.yaml`, `data/partenaires.yaml`, `data/boutique.yaml` |
 | Adresse, téléphone, liens, menus | `hugo.toml` |
-| Textes des boutons | `i18n/fr.yaml`, `en.yaml`, `es.yaml` |
+| Textes des boutons | `i18n/` (un fichier par langue) |
 | Couleurs et mise en page | `assets/css/main.css` |
 
 ## Traduire
 
-Le français est la référence : `page.md`. Pour traduire, ajoutez `page.en.md` ou `page.es.md` à côté, avec le même en-tête (date, image, liens…). Sans traduction, la version française s'affiche, avec une mention.
+Le français est la référence : `page.md`. Pour traduire, ajoutez à côté `page.en.md`, `page.es.md`, `page.pt-br.md`, `page.zh.md` ou `page.ja.md`, avec le même en-tête (date, image, liens…). Sans traduction, la version française s'affiche, avec une mention.
 
 ## Blocs utilisables dans les pages
 

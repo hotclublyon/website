@@ -58,6 +58,13 @@
     frame.focus();
   }));
 
+  // Referme le menu des langues au clic extérieur ou avec Échap.
+  const langs = document.querySelector('.langs');
+  if (langs) {
+    addEventListener('click', (e) => { if (!langs.contains(e.target)) langs.open = false; });
+    addEventListener('keydown', (e) => { if (e.key === 'Escape') langs.open = false; });
+  }
+
   // Ouvre la question visée par l'adresse (…/infos/#venir).
   const open = () => {
     const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));

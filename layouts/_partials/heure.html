@@ -1,0 +1,4 @@
+{{- /* Heure du concert dans l'usage de la langue : 20h30 (fr, pt-br), 20:30 ailleurs. */ -}}
+{{- $h := . -}}
+{{- if not (in (slice "fr" "pt-br") site.Language.Lang) }}{{ $h = replace $h "h" ":" }}{{ end -}}
+{{- return $h -}}

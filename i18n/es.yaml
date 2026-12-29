@@ -76,3 +76,8 @@ tag_hors-les-murs: "Fuera del club"
 tag_gratuit: "Gratis"
 tag_gratuit-adherents: "Gratis para socios"
 tag_complet: "Agotado"
+# Formats de date (syntaxe Go : 2 = jour, Jan/January = mois, Mon = jour de la semaine)
+date_short: "Mon 2 Jan"
+date_day_month: "2 Jan"
+date_month: "January"
+date_month_year: "January 2006"

@@ -4,7 +4,7 @@
 {{- $past := lt .Date $today }}
 {{- $tags := .Params.tags | default slice }}
 {{- $full := in $tags "complet" }}
-{{- $heure := .Params.heure }}
+{{- $heure := "" }}{{ with .Params.heure }}{{ $heure = partial "heure.html" . }}{{ end }}
 {{- $agenda := site.GetPage "/agenda" }}
 <div class="wrap event-page">
   <p class="crumb"><a href="{{ $agenda.RelPermalink }}">← {{ $agenda.LinkTitle }}</a></p>
@@ -104,7 +104,7 @@
 </div>
 {{- if not (or $past $full) }}
 <div class="bookbar">
-  <span>{{ .Date | time.Format "Mon 2 Jan" | strings.FirstUpper }}{{ with $heure }} · {{ . }}{{ end }}</span>
+  <span>{{ .Date | time.Format (T "date_short") | strings.FirstUpper }}{{ with $heure }} · {{ . }}{{ end }}</span>
   <a class="btn btn--gold btn--sm" href="{{ .Params.billetterie | default site.Params.billetterie }}" rel="noopener">{{ partial "icon.html" "ticket" }}{{ T "book" }}</a>
 </div>
 {{- end }}

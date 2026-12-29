@@ -47,19 +47,40 @@ summaryLength = 30
 [languages]
   [languages.fr]
     label = 'Français'
+    locale = 'fr'
     weight = 1
     [languages.fr.params]
       description = 'Le Hot Club de Lyon, plus ancien club de jazz d’Europe encore en activité : concerts et jam sessions du mercredi au samedi, au cœur de la Presqu’île.'
   [languages.en]
     label = 'English'
+    locale = 'en'
     weight = 2
     [languages.en.params]
       description = 'Hot Club de Lyon, the oldest jazz club in Europe still in operation: concerts and jam sessions from Wednesday to Saturday in the heart of Lyon.'
   [languages.es]
     label = 'Español'
+    locale = 'es'
     weight = 3
     [languages.es.params]
       description = 'Hot Club de Lyon, el club de jazz en activo más antiguo de Europa: conciertos y jam sessions de miércoles a sábado en el corazón de Lyon.'
+  [languages.pt-br]
+    label = 'Português'
+    locale = 'pt-BR'
+    weight = 4
+    [languages.pt-br.params]
+      description = 'Hot Club de Lyon, o clube de jazz mais antigo da Europa ainda em atividade: shows e jam sessions de quarta a sábado, no coração de Lyon.'
+  [languages.zh]
+    label = '中文'
+    locale = 'zh-CN'
+    weight = 5
+    [languages.zh.params]
+      description = 'Hot Club de Lyon，欧洲至今仍在营业的最古老爵士俱乐部：每周三至周六在里昂市中心举办音乐会与即兴演奏会（jam session）。'
+  [languages.ja]
+    label = '日本語'
+    locale = 'ja-JP'
+    weight = 6
+    [languages.ja.params]
+      description = 'Hot Club de Lyon（ホット・クラブ・ド・リヨン）は、現在も営業を続けるヨーロッパ最古のジャズクラブ。リヨンの中心部で、水曜から土曜までコンサートとジャムセッションを開催しています。'
 
 # Menus : le libellé affiché est le titre de la page, dans la langue du visiteur.
 [menus]
@@ -126,7 +147,7 @@ summaryLength = 30
     weight = 20
 
 # Tout le contenu est rédigé en français (fichier.md). Une traduction se fait en ajoutant
-# fichier.en.md ou fichier.es.md à côté. Sans traduction, la version française est affichée.
+# fichier.en.md, fichier.es.md, fichier.pt-br.md, fichier.zh.md ou fichier.ja.md à côté. Sans traduction, la version française est affichée.
 [module]
   [[module.mounts]]
     source = 'content'
@@ -135,7 +156,7 @@ summaryLength = 30
     source = 'content'
     target = 'content'
     [module.mounts.sites.matrix]
-      languages = ['en', 'es']
+      languages = ['en', 'es', 'pt-br', 'zh', 'ja']
 
 [imaging]
   resampleFilter = 'Lanczos'

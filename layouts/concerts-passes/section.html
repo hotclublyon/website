@@ -13,7 +13,7 @@
     <ul class="archive__list">
     {{- $year = $y }}
     {{- end }}
-    <li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format "2 Jan" }}</time> <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.genre }} <span>{{ . | lower }}</span>{{ end }}</li>
+    <li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format (T "date_day_month") }}</time> <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.genre }} <span>{{ . | lower }}</span>{{ end }}</li>
   {{- end }}
   {{- if $year }}</ul>{{ end }}
   </div>

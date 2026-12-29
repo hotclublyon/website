@@ -1,21 +1,21 @@
 # Équipe affichée sur la page « Le Hot Club ».
-- groupe: { fr: "Conseil d’administration", en: "Board", es: "Junta directiva" }
+- groupe: { fr: "Conseil d’administration", en: "Board", es: "Junta directiva", pt-br: "Conselho de administração", zh: "理事会", ja: "理事会" }
   membres:
     - nom: "Ludwig Laisné"
-      role: { fr: "Président", en: "President", es: "Presidencia" }
+      role: { fr: "Président", en: "President", es: "Presidencia", pt-br: "Presidência", zh: "主席", ja: "会長" }
     - nom: "Gilles Regal"
-      role: { fr: "Secrétaire", en: "Secretary", es: "Secretaría" }
+      role: { fr: "Secrétaire", en: "Secretary", es: "Secretaría", pt-br: "Secretaria", zh: "秘书", ja: "書記" }
     - nom: "Jamel-Cédric Lema"
-      role: { fr: "Trésorier", en: "Treasurer", es: "Tesorería" }
+      role: { fr: "Trésorier", en: "Treasurer", es: "Tesorería", pt-br: "Tesouraria", zh: "财务", ja: "会計" }
     - nom: "Martine Couttelin"
-      role: { fr: "Membre du conseil d’administration", en: "Board member", es: "Miembro de la junta directiva" }
+      role: { fr: "Membre du conseil d’administration", en: "Board member", es: "Miembro de la junta directiva", pt-br: "Integrante do conselho de administração", zh: "理事", ja: "理事" }
     - nom: "Adrien Bernet"
-      role: { fr: "Membre du conseil d’administration", en: "Board member", es: "Miembro de la junta directiva" }
+      role: { fr: "Membre du conseil d’administration", en: "Board member", es: "Miembro de la junta directiva", pt-br: "Integrante do conselho de administração", zh: "理事", ja: "理事" }
     - nom: "Marion Batard"
-      role: { fr: "Membre du conseil d’administration", en: "Board member", es: "Miembro de la junta directiva" }
-- groupe: { fr: "Équipe salariée", en: "Staff", es: "Equipo" }
+      role: { fr: "Membre du conseil d’administration", en: "Board member", es: "Miembro de la junta directiva", pt-br: "Integrante do conselho de administração", zh: "理事", ja: "理事" }
+- groupe: { fr: "Équipe salariée", en: "Staff", es: "Equipo", pt-br: "Equipe", zh: "工作团队", ja: "スタッフ" }
   membres:
     - nom: "Barnabé Millat"
-      role: { fr: "Régisseur général et barman", en: "Stage manager and bar", es: "Regiduría general y bar" }
+      role: { fr: "Régisseur général et barman", en: "Stage manager and bar", es: "Regiduría general y bar", pt-br: "Direção técnica e bar", zh: "舞台技术总管兼酒吧", ja: "舞台監督・バー担当" }
     - nom: "Alice Padioleau"
-      role: { fr: "Administration, production et communication", en: "Administration, production and communication", es: "Administración, producción y comunicación" }
+      role: { fr: "Administration, production et communication", en: "Administration, production and communication", es: "Administración, producción y comunicación", pt-br: "Administração, produção e comunicação", zh: "行政、制作与宣传", ja: "事務・制作・広報" }

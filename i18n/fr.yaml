@@ -76,3 +76,8 @@ tag_hors-les-murs: "Hors les murs"
 tag_gratuit: "Gratuit"
 tag_gratuit-adherents: "Gratuit adhérents"
 tag_complet: "Complet"
+# Formats de date (syntaxe Go : 2 = jour, Jan/January = mois, Mon = jour de la semaine)
+date_short: "Mon 2 Jan"
+date_day_month: "2 Jan"
+date_month: "January"
+date_month_year: "January 2006"

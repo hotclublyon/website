@@ -76,3 +76,8 @@ tag_hors-les-murs: "Off-site"
 tag_gratuit: "Free"
 tag_gratuit-adherents: "Free for members"
 tag_complet: "Sold out"
+# Formats de date (syntaxe Go : 2 = jour, Jan/January = mois, Mon = jour de la semaine)
+date_short: "Mon 2 Jan"
+date_day_month: "2 Jan"
+date_month: "January"
+date_month_year: "January 2006"

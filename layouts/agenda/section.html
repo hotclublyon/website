@@ -20,13 +20,13 @@
   {{- $groups := $upcoming.GroupByDate "2006-01" "asc" }}
   <nav class="months" aria-label="{{ T "months" }}">
     {{- range $groups }}
-    <a href="#m-{{ .Key }}" data-month-link="{{ .Key }}">{{ (index .Pages 0).Date | time.Format "January" | strings.FirstUpper }}</a>
+    <a href="#m-{{ .Key }}" data-month-link="{{ .Key }}">{{ (index .Pages 0).Date | time.Format (T "date_month") | strings.FirstUpper }}</a>
     {{- end }}
   </nav>
   <div data-upcoming>
     {{- range $groups }}
     <section class="month" id="m-{{ .Key }}" data-month="{{ .Key }}">
-      <h2 class="rule">{{ (index .Pages 0).Date | time.Format "January 2006" | strings.FirstUpper }}</h2>
+      <h2 class="rule">{{ (index .Pages 0).Date | time.Format (T "date_month_year") | strings.FirstUpper }}</h2>
       {{- range .Pages.ByDate }}
       {{ partial "event-row.html" . }}
       {{- end }}

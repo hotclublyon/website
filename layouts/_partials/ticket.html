@@ -7,8 +7,8 @@
     </div>
     <div class="ticket__body">
       <p class="ticket__when">
-        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format "Mon 2 Jan" }}</time>
-        {{ with .Params.heure }}<span>{{ . }}</span>{{ end }}
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format (T "date_short") }}</time>
+        {{ with .Params.heure }}<span>{{ partial "heure.html" . }}</span>{{ end }}
       </p>
       <h3 class="ticket__title">{{ .Title }}</h3>
       {{- with .Params.soustitre | default .Params.genre }}<p class="ticket__genre">{{ . }}</p>{{ end }}
