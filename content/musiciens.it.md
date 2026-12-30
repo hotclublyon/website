@@ -18,6 +18,6 @@ chapo: "Suonare all’Hot Club, prepararsi al concerto."
 
 {{< bouton texte="Scheda tecnica del club (PDF, in francese)" lien="/documents/fiche-technique.pdf" style="ligne" icone="download" >}}
 
-## Venire a una jam
+## Venire a una Jam
 
-Il mercoledì il palco è aperto: vedi la pagina [Jam session](/jam-sessions/).
+Nei mercoledì di Jam il palco è aperto. Dopo i concerti, anche la Jam è la benvenuta. Vedi la pagina [Jam session](/jam-sessions/).

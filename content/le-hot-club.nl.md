@@ -6,7 +6,7 @@ image: /media/club/salle-voutee.jpg
 
 ## De club vandaag
 
-Van woensdag tot en met zaterdag, van september tot en met juni, is de kelder op nummer 26 van de rue Lanterne het thuis van alle jazzstijlen. Het programma brengt grote namen, de scene van Lyon en jonge muzikanten van de conservatoria en muziekscholen uit de regio samen. Op woensdag staat het podium open voor iedereen tijdens de [jamsessies](/jam-sessions/).
+Van woensdag tot en met zaterdag, van september tot en met juni, is de kelder op nummer 26 van de rue Lanterne het thuis van alle jazzstijlen. Het programma brengt grote namen, de scene van Lyon en jonge muzikanten van de conservatoria en muziekscholen uit de regio samen. Op [Jamwoensdagen](/jam-sessions/) staat het podium open voor iedereen. Ook na de concerten is jammen welkom.
 
 De **bar** gaat 1 uur voor het concert open, en ook in de pauze en na afloop: de ideale plek om indrukken uit te wisselen.
 

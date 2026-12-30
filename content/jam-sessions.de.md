@@ -1,10 +1,10 @@
 ---
 title: "Jamsessions"
-chapo: "Jeden Mittwoch gehört die Bühne Ihnen."
+chapo: "An den Jam-Mittwochen ist die Bühne offen. Auch nach den Konzerten darf gern gejammt werden!"
 image: /media/club/jam-session.jpg
 ---
 
-Stellen Sie sich einen echten Konzertsaal vor, auf dessen Bühne seit Jahrzehnten große Namen des Jazz stehen. Jeden Mittwochabend gehört sie der Risikofreude und Kreativität von Künstlerinnen und Künstlern jeden Alters und jeden Niveaus. Nur die Absicht zählt, und Wohlwollen ist Gesetz.
+Stellen Sie sich einen echten Konzertsaal vor, auf dessen Bühne seit Jahrzehnten große Namen des Jazz stehen. An den Jam-Mittwochen gehört sie der Risikofreude und Kreativität von Künstlerinnen und Künstlern jeden Alters und jeden Niveaus. Nur die Absicht zählt, und Wohlwollen ist Gesetz.
 
 Spielen Sie mit Freunden und lernen Sie andere Musikerinnen und Musiker kennen. Trauen Sie sich, den Rest erledigt die Magie der Jam!
 

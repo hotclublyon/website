@@ -1,20 +1,20 @@
 ---
 title: "Jamsessies"
-chapo: "Elke woensdag is het podium van jou."
+chapo: "Op Jamwoensdagen is het podium open. Ook na de concerten is jammen welkom!"
 image: /media/club/jam-session.jpg
 ---
 
-Stel je een echte concertzaal voor, met een podium waar al tientallen jaren grote namen uit de jazz spelen. Elke woensdagavond staat het in het teken van durf en creativiteit, voor artiesten van alle leeftijden en elk niveau. Alleen de intentie telt, en vriendelijkheid is de regel.
+Stel je een echte concertzaal voor, met een podium waar al tientallen jaren grote namen uit de jazz spelen. Op Jamwoensdagen staat het in het teken van durf en creativiteit, voor artiesten van alle leeftijden en elk niveau. Alleen de intentie telt, en vriendelijkheid is de regel.
 
-Kom spelen met je vrienden en ontmoet andere muzikanten. Waag gerust de sprong, de magie van de jam doet de rest!
+Kom spelen met je vrienden en ontmoet andere muzikanten. Waag gerust de sprong, de magie van de Jam doet de rest!
 
-## Volgende jams
+## Volgende Jams
 
 {{< prochains-concerts tag="jam" nombre="3" >}}
 
 ## Prijzen
 
-De jam begint om 20:30 uur.
+De Jam begint om 20:30 uur.
 
 {{< tarifs-jam >}}
 

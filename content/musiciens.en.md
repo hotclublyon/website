@@ -20,4 +20,4 @@ chapo: "Playing at the Hot Club, getting ready for your concert."
 
 ## Come and jam
 
-The stage is open on Wednesdays: see the [Jam sessions](/jam-sessions/) page.
+On Jam Wednesdays, the stage is open. Jamming after the concerts is welcome too. See the [Jam sessions](/jam-sessions/) page.

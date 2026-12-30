@@ -21,4 +21,4 @@ aliases: ["/espace-musicien/"]
 
 ## Venir jammer
 
-Le mercredi, la scène est ouverte : voir la page [Jam sessions](/jam-sessions/).
+Les mercredis de Jam, la scène est ouverte. Après les concerts, la Jam est aussi la bienvenue. Voir la page [Jam sessions](/jam-sessions/).

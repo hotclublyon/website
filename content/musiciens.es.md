@@ -20,4 +20,4 @@ chapo: "Tocar en el Hot Club, preparar tu concierto."
 
 ## Venir a improvisar
 
-Los miércoles el escenario está abierto: consulta la página [Jam sessions](/jam-sessions/).
+Los miércoles de Jam, el escenario está abierto. Después de los conciertos, la Jam también es bienvenida. Consulta la página [Jam sessions](/jam-sessions/).

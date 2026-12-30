@@ -6,7 +6,7 @@ image: /media/club/salle-voutee.jpg
 
 ## Il club oggi
 
-Dal mercoledì al sabato, da settembre a giugno, la cantina al 26 di rue Lanterne accoglie tutti gli stili del jazz. Il programma unisce grandi nomi, scena lionese e giovani musicisti provenienti dai conservatori e dalle scuole di musica della regione. Il mercoledì il palco è aperto a tutti per le [jam session](/jam-sessions/).
+Dal mercoledì al sabato, da settembre a giugno, la cantina al 26 di rue Lanterne accoglie tutti gli stili del jazz. Il programma unisce grandi nomi, scena lionese e giovani musicisti provenienti dai conservatori e dalle scuole di musica della regione. Nei mercoledì di [Jam](/jam-sessions/) il palco è aperto a tutti. Dopo i concerti, anche la Jam è la benvenuta.
 
 Il **bar** apre 1 ora prima del concerto, durante l’intervallo e dopo lo spettacolo: il luogo ideale per scambiarsi le impressioni.
 

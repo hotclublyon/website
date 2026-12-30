@@ -7,7 +7,7 @@ aliases: ["/a-propos/", "/lequipe-du-hot/"]
 
 ## Le club aujourd’hui
 
-Du mercredi au samedi, de septembre à juin, la cave du 26 rue Lanterne accueille tous les styles de jazz. La programmation mêle têtes d’affiche, scène lyonnaise et jeunes musiciennes et musiciens issus des conservatoires et des écoles de musique de la région. Le mercredi, la scène est ouverte à toutes et tous pour les [jam sessions](/jam-sessions/).
+Du mercredi au samedi, de septembre à juin, la cave du 26 rue Lanterne accueille tous les styles de jazz. La programmation mêle têtes d’affiche, scène lyonnaise et jeunes musiciennes et musiciens issus des conservatoires et des écoles de musique de la région. Les mercredis de [Jam](/jam-sessions/), la scène est ouverte à toutes et tous. Après les concerts, la Jam est aussi la bienvenue.
 
 Le **bar** ouvre 1 h avant le concert, pendant l’entracte et après la représentation : l’endroit idéal pour échanger ses impressions.
 

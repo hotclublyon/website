@@ -6,7 +6,7 @@ image: /media/club/salle-voutee.jpg
 
 ## O clube hoje
 
-De quarta a sábado, de setembro a junho, a adega do 26 rue Lanterne recebe todos os estilos de jazz. A programação reúne grandes nomes, a cena de Lyon e jovens músicos dos conservatórios e escolas de música da região. Às quartas-feiras, o palco é aberto a todos nas [jam sessions](/jam-sessions/).
+De quarta a sábado, de setembro a junho, a adega do 26 rue Lanterne recebe todos os estilos de jazz. A programação reúne grandes nomes, a cena de Lyon e jovens músicos dos conservatórios e escolas de música da região. Nas quartas de [Jam](/jam-sessions/), o palco é aberto a todos. Depois dos shows, a Jam também é bem-vinda.
 
 O **bar** abre 1 hora antes do show, durante o intervalo e depois da apresentação: o lugar ideal para trocar impressões.
 

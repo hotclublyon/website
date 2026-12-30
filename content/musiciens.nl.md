@@ -20,4 +20,4 @@ chapo: "Optreden in de Hot Club, je concert voorbereiden."
 
 ## Komen jammen
 
-Op woensdag is het podium open: zie de pagina [Jamsessies](/jam-sessions/).
+Op Jamwoensdagen is het podium open. Ook na de concerten is jammen welkom. Zie de pagina [Jamsessies](/jam-sessions/).

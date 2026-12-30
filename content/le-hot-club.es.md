@@ -6,7 +6,7 @@ image: /media/club/salle-voutee.jpg
 
 ## El club hoy
 
-De miércoles a sábado, de septiembre a junio, la bodega del 26 rue Lanterne acoge todos los estilos de jazz. La programación reúne a grandes nombres, a la escena de Lyon y a jóvenes músicos de los conservatorios y escuelas de música de la región. Los miércoles, el escenario se abre a todo el mundo con las [jam sessions](/jam-sessions/).
+De miércoles a sábado, de septiembre a junio, la bodega del 26 rue Lanterne acoge todos los estilos de jazz. La programación reúne a grandes nombres, a la escena de Lyon y a jóvenes músicos de los conservatorios y escuelas de música de la región. Los miércoles de [Jam](/jam-sessions/), el escenario está abierto a todo el mundo. Después de los conciertos, la Jam también es bienvenida.
 
 El **bar** abre 1 hora antes del concierto, durante el descanso y después de la actuación: el lugar ideal para compartir impresiones.
 

@@ -20,4 +20,4 @@ chapo: "Im Hot Club auftreten, das Konzert vorbereiten."
 
 ## Zum Jammen kommen
 
-Mittwochs ist die Bühne offen: siehe die Seite [Jamsessions](/jam-sessions/).
+An den Jam-Mittwochen ist die Bühne offen. Auch nach den Konzerten darf gern gejammt werden. Siehe die Seite [Jamsessions](/jam-sessions/).

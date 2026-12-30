@@ -18,6 +18,6 @@ chapo: "Tocar no Hot Club, preparar sua apresentação."
 
 {{< bouton texte="Ficha técnica do clube (PDF, em francês)" lien="/documents/fiche-technique.pdf" style="ligne" icone="download" >}}
 
-## Participar de uma jam
+## Participar de uma Jam
 
-Às quartas-feiras, o palco é aberto: veja a página [Jam sessions](/jam-sessions/).
+Nas quartas de Jam, o palco é aberto. Depois dos shows, a Jam também é bem-vinda. Veja a página [Jam sessions](/jam-sessions/).

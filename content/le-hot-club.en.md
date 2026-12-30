@@ -6,7 +6,7 @@ image: /media/club/salle-voutee.jpg
 
 ## The club today
 
-From Wednesday to Saturday, September to June, the cellar at 26 rue Lanterne welcomes every style of jazz. The programme brings together headliners, the Lyon scene and young musicians from the region’s conservatoires and music schools. On Wednesdays the stage is open to everyone for the [jam sessions](/jam-sessions/).
+From Wednesday to Saturday, September to June, the cellar at 26 rue Lanterne welcomes every style of jazz. The programme brings together headliners, the Lyon scene and young musicians from the region’s conservatoires and music schools. On [Jam](/jam-sessions/) Wednesdays, the stage is open to everyone. Jamming after the concerts is welcome too.
 
 The **bar** opens 1 hour before the concert, during the interval and after the show: the perfect place to talk about what you have just heard.
 

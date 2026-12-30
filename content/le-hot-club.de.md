@@ -6,7 +6,7 @@ image: /media/club/salle-voutee.jpg
 
 ## Der Club heute
 
-Von Mittwoch bis Samstag, von September bis Juni, ist der Keller in der 26 rue Lanterne für alle Stilrichtungen des Jazz offen. Das Programm vereint bekannte Namen, die Lyoner Szene und junge Musikerinnen und Musiker aus den Konservatorien und Musikschulen der Region. Mittwochs steht die Bühne bei den [Jamsessions](/jam-sessions/) allen offen.
+Von Mittwoch bis Samstag, von September bis Juni, ist der Keller in der 26 rue Lanterne für alle Stilrichtungen des Jazz offen. Das Programm vereint bekannte Namen, die Lyoner Szene und junge Musikerinnen und Musiker aus den Konservatorien und Musikschulen der Region. An den [Jam-Mittwochen](/jam-sessions/) steht die Bühne allen offen. Auch nach den Konzerten darf gern gejammt werden.
 
 Die **Bar** öffnet 1 Stunde vor dem Konzert, in der Pause und nach der Vorstellung: der ideale Ort, um sich auszutauschen.
 
