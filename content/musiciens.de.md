@@ -1,6 +1,6 @@
 ---
 title: "Musiker:innen"
-chapo: "Im Hot Club auftreten, proben, das Konzert vorbereiten."
+chapo: "Im Hot Club auftreten, das Konzert vorbereiten."
 ---
 
 ## Ein Konzert vorschlagen
@@ -17,10 +17,6 @@ chapo: "Im Hot Club auftreten, proben, das Konzert vorbereiten."
 ## Vorbereitung
 
 {{< bouton texte="Technisches Datenblatt des Clubs (PDF, Französisch)" lien="/documents/fiche-technique.pdf" style="ligne" icone="download" >}}
-
-## Im Club proben
-
-Um einen Probentermin zu reservieren, schreiben Sie an [repetition@hotclubjazzlyon.com](mailto:repetition@hotclubjazzlyon.com).
 
 ## Zum Jammen kommen
 

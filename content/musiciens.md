@@ -1,6 +1,6 @@
 ---
 title: "Musicien·nes"
-chapo: "Jouer au Hot Club, répéter, préparer sa venue."
+chapo: "Jouer au Hot Club, préparer sa venue."
 aliases: ["/espace-musicien/"]
 ---
 
@@ -18,10 +18,6 @@ aliases: ["/espace-musicien/"]
 ## Préparer sa venue
 
 {{< bouton texte="Fiche technique du club (PDF)" lien="/documents/fiche-technique.pdf" style="ligne" icone="download" >}}
-
-## Répéter au club
-
-Pour réserver un créneau de répétition, écrivez à [repetition@hotclubjazzlyon.com](mailto:repetition@hotclubjazzlyon.com).
 
 ## Venir jammer
 

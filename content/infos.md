@@ -35,11 +35,11 @@ Oui. Il ouvre 1 h avant le concert, puis pendant l’entracte et après la repr�
 {{< /faq >}}
 
 {{< faq "La salle est-elle équipée pour les personnes malentendantes ?" "accessibilite" >}}
-Oui, la salle dispose d’une amplification sonore par boucle à induction magnétique. Pour toute autre question d’accessibilité, [écrivez-nous](mailto:contact@hotclubjazzlyon.com) avant votre venue.
+Oui, la salle dispose d’une amplification sonore par boucle à induction magnétique. Pour toute autre question d’accessibilité, [écrivez-nous](mailto:hotclub.contact@gmail.com) avant votre venue.
 {{< /faq >}}
 
 {{< faq "J’ai perdu un objet au club, que faire ?" "objets-trouves" >}}
-[Écrivez-nous](mailto:contact@hotclubjazzlyon.com?subject=Objet%20perdu) en précisant la date du concert et la description de l’objet.
+[Écrivez-nous](mailto:hotclub.contact@gmail.com?subject=Objet%20perdu) en précisant la date du concert et la description de l’objet.
 {{< /faq >}}
 
 ## Travailler avec le club
@@ -49,7 +49,7 @@ Remplissez le formulaire de programmation avec vos enregistrements. Les étapes 
 {{< /faq >}}
 
 {{< faq "Le Hot Club accueille-t-il des résidences ?" "residences" >}}
-[Écrivez-nous](mailto:contact@hotclubjazzlyon.com?subject=R%C3%A9sidence) pour nous présenter votre projet. Pour un simple créneau de répétition : [repetition@hotclubjazzlyon.com](mailto:repetition@hotclubjazzlyon.com).
+[Écrivez-nous](mailto:hotclub.contact@gmail.com?subject=R%C3%A9sidence) pour nous présenter votre projet.
 {{< /faq >}}
 
 {{< faq "Est-il possible de privatiser le Hot Club ?" "privatisation" >}}
@@ -61,7 +61,7 @@ Consultez la page [Partenaires](/partenaires/) et contactez-nous.
 {{< /faq >}}
 
 {{< faq "Je suis un média, qui contacter ?" "presse" >}}
-Écrivez à [contact@hotclubjazzlyon.com](mailto:contact@hotclubjazzlyon.com?subject=Presse) en précisant votre média et le concert concerné.
+Écrivez à [hotclub.contact@gmail.com](mailto:hotclub.contact@gmail.com?subject=Presse) en précisant votre média et le concert concerné.
 {{< /faq >}}
 
 {{< faq "Comment devenir bénévole ?" "benevole" >}}

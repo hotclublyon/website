@@ -35,11 +35,11 @@ chapo: "如何前来、联系团队、登台演出、包场：常见问题解答
 {{< /faq >}}
 
 {{< faq "场内有为听障人士提供的设备吗？" "accessibilite" >}}
-有，演出厅配备了磁感应环路助听系统。如有其他无障碍需求，请在到访前[给我们写信](mailto:contact@hotclubjazzlyon.com)。
+有，演出厅配备了磁感应环路助听系统。如有其他无障碍需求，请在到访前[给我们写信](mailto:hotclub.contact@gmail.com)。
 {{< /faq >}}
 
 {{< faq "我在俱乐部遗失了物品，怎么办？" "objets-trouves" >}}
-请[给我们写信](mailto:contact@hotclubjazzlyon.com?subject=Lost%20property)，注明演出日期并描述该物品。
+请[给我们写信](mailto:hotclub.contact@gmail.com?subject=Lost%20property)，注明演出日期并描述该物品。
 {{< /faq >}}
 
 ## 与俱乐部合作
@@ -49,7 +49,7 @@ chapo: "如何前来、联系团队、登台演出、包场：常见问题解答
 {{< /faq >}}
 
 {{< faq "Hot Club 接待驻场创作吗？" "residences" >}}
-请[给我们写信](mailto:contact@hotclubjazzlyon.com?subject=Residency)介绍您的项目。如需预约排练时段，请联系 [repetition@hotclubjazzlyon.com](mailto:repetition@hotclubjazzlyon.com)。
+请[给我们写信](mailto:hotclub.contact@gmail.com?subject=Residency)介绍您的项目。
 {{< /faq >}}
 
 {{< faq "可以包场吗？" "privatisation" >}}
@@ -61,7 +61,7 @@ chapo: "如何前来、联系团队、登台演出、包场：常见问题解答
 {{< /faq >}}
 
 {{< faq "我是媒体，应该联系谁？" "presse" >}}
-请写信至 [contact@hotclubjazzlyon.com](mailto:contact@hotclubjazzlyon.com?subject=Press)，注明您所属的媒体和相关演出。
+请写信至 [hotclub.contact@gmail.com](mailto:hotclub.contact@gmail.com?subject=Press)，注明您所属的媒体和相关演出。
 {{< /faq >}}
 
 {{< faq "如何成为志愿者？" "benevole" >}}

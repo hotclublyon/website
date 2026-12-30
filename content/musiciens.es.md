@@ -1,6 +1,6 @@
 ---
 title: "Músicos"
-chapo: "Tocar en el Hot Club, ensayar, preparar tu concierto."
+chapo: "Tocar en el Hot Club, preparar tu concierto."
 ---
 
 ## Proponer un concierto
@@ -17,10 +17,6 @@ chapo: "Tocar en el Hot Club, ensayar, preparar tu concierto."
 ## Preparar tu visita
 
 {{< bouton texte="Ficha técnica del club (PDF, en francés)" lien="/documents/fiche-technique.pdf" style="ligne" icone="download" >}}
-
-## Ensayar en el club
-
-Para reservar un horario de ensayo, escribe a [repetition@hotclubjazzlyon.com](mailto:repetition@hotclubjazzlyon.com).
 
 ## Venir a improvisar
 

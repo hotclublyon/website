@@ -25,4 +25,4 @@ Als je ons schrijft of je inschrijft voor de nieuwsbrief, gebruiken we je adres 
 
 ## Je rechten
 
-Je kunt je gegevens opvragen, laten corrigeren of laten verwijderen door te schrijven naar [contact@hotclubjazzlyon.com](mailto:contact@hotclubjazzlyon.com). Je kunt ook een klacht indienen bij de Franse toezichthouder, de [CNIL](https://www.cnil.fr/en).
+Je kunt je gegevens opvragen, laten corrigeren of laten verwijderen door te schrijven naar [hotclub.contact@gmail.com](mailto:hotclub.contact@gmail.com). Je kunt ook een klacht indienen bij de Franse toezichthouder, de [CNIL](https://www.cnil.fr/en).

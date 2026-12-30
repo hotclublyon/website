@@ -7,7 +7,7 @@ aliases: ["/espace-privatisation/"]
 
 Nous préparons votre événement pour que vous profitiez, avec vos convives, d’une soirée authentique et riche en émotions.
 
-{{< bouton texte="Demander un devis" lien="mailto:privatisation@hotclubjazzlyon.com?subject=Demande%20de%20privatisation" icone="mail" >}}
+{{< bouton texte="Demander un devis" lien="mailto:hotclub.contact@gmail.com?subject=Demande%20de%20privatisation" icone="mail" >}}
 
 ## Un décor authentique
 

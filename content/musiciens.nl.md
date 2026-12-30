@@ -1,6 +1,6 @@
 ---
 title: "Muzikanten"
-chapo: "Optreden in de Hot Club, repeteren, je concert voorbereiden."
+chapo: "Optreden in de Hot Club, je concert voorbereiden."
 ---
 
 ## Een concert voorstellen
@@ -17,10 +17,6 @@ chapo: "Optreden in de Hot Club, repeteren, je concert voorbereiden."
 ## Je voorbereiden
 
 {{< bouton texte="Technische fiche van de club (pdf, Frans)" lien="/documents/fiche-technique.pdf" style="ligne" icone="download" >}}
-
-## Repeteren in de club
-
-Wil je een repetitiemoment reserveren, schrijf dan naar [repetition@hotclubjazzlyon.com](mailto:repetition@hotclubjazzlyon.com).
 
 ## Komen jammen
 

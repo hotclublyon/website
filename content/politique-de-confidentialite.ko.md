@@ -25,4 +25,4 @@ chapo: "이 사이트는 쿠키를 저장하지 않으며 방문을 추적하지
 
 ## 이용자의 권리
 
-[contact@hotclubjazzlyon.com](mailto:contact@hotclubjazzlyon.com)으로 연락하시면 개인정보의 열람, 정정, 삭제를 요청하실 수 있습니다. 프랑스 개인정보 보호 기관인 [CNIL](https://www.cnil.fr/en)에 민원을 제기하실 수도 있습니다.
+[hotclub.contact@gmail.com](mailto:hotclub.contact@gmail.com)으로 연락하시면 개인정보의 열람, 정정, 삭제를 요청하실 수 있습니다. 프랑스 개인정보 보호 기관인 [CNIL](https://www.cnil.fr/en)에 민원을 제기하실 수도 있습니다.

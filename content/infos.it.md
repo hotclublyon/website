@@ -34,11 +34,11 @@ Sì. Apre 1 ora prima del concerto, poi durante l’intervallo e dopo lo spettac
 {{< /faq >}}
 
 {{< faq "La sala è attrezzata per le persone con problemi di udito?" "accessibilite" >}}
-Sì, la sala dispone di un sistema di amplificazione a induzione magnetica. Per qualsiasi altra domanda sull’accessibilità, [scrivici](mailto:contact@hotclubjazzlyon.com) prima della visita.
+Sì, la sala dispone di un sistema di amplificazione a induzione magnetica. Per qualsiasi altra domanda sull’accessibilità, [scrivici](mailto:hotclub.contact@gmail.com) prima della visita.
 {{< /faq >}}
 
 {{< faq "Ho perso un oggetto al club, che cosa devo fare?" "objets-trouves" >}}
-[Scrivici](mailto:contact@hotclubjazzlyon.com?subject=Oggetto%20smarrito) indicando la data del concerto e la descrizione dell’oggetto.
+[Scrivici](mailto:hotclub.contact@gmail.com?subject=Oggetto%20smarrito) indicando la data del concerto e la descrizione dell’oggetto.
 {{< /faq >}}
 
 ## Lavorare con il club
@@ -48,7 +48,7 @@ Compila il modulo allegando le tue registrazioni. Le tappe sono descritte nella 
 {{< /faq >}}
 
 {{< faq "L’Hot Club ospita residenze artistiche?" "residences" >}}
-[Scrivici](mailto:contact@hotclubjazzlyon.com?subject=Residenza) per presentarci il tuo progetto. Per una semplice fascia oraria di prove: [repetition@hotclubjazzlyon.com](mailto:repetition@hotclubjazzlyon.com).
+[Scrivici](mailto:hotclub.contact@gmail.com?subject=Residenza) per presentarci il tuo progetto.
 {{< /faq >}}
 
 {{< faq "È possibile affittare l’Hot Club per un evento privato?" "privatisation" >}}
@@ -60,7 +60,7 @@ Consulta la pagina [Partner](/partenaires/) e contattaci.
 {{< /faq >}}
 
 {{< faq "Lavoro per un media, chi posso contattare?" "presse" >}}
-Scrivi a [contact@hotclubjazzlyon.com](mailto:contact@hotclubjazzlyon.com?subject=Stampa) indicando la tua testata e il concerto che ti interessa.
+Scrivi a [hotclub.contact@gmail.com](mailto:hotclub.contact@gmail.com?subject=Stampa) indicando la tua testata e il concerto che ti interessa.
 {{< /faq >}}
 
 {{< faq "Come posso fare volontariato?" "benevole" >}}

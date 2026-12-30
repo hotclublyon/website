@@ -6,7 +6,7 @@ image: /media/club/salle-panorama.jpg
 
 Wir bereiten Ihre Veranstaltung vor, damit Sie und Ihre Gäste einen authentischen, stimmungsvollen Abend genießen können.
 
-{{< bouton texte="Angebot anfordern" lien="mailto:privatisation@hotclubjazzlyon.com?subject=Private%20Feier" icone="mail" >}}
+{{< bouton texte="Angebot anfordern" lien="mailto:hotclub.contact@gmail.com?subject=Private%20Feier" icone="mail" >}}
 
 ## Ein authentischer Rahmen
 

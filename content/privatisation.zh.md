@@ -6,7 +6,7 @@ image: /media/club/salle-panorama.jpg
 
 我们为您筹备活动，让您和宾客共度一个真挚而动人的夜晚。
 
-{{< bouton texte="索取报价" lien="mailto:privatisation@hotclubjazzlyon.com?subject=Private%20hire" icone="mail" >}}
+{{< bouton texte="索取报价" lien="mailto:hotclub.contact@gmail.com?subject=Private%20hire" icone="mail" >}}
 
 ## 原汁原味的空间
 

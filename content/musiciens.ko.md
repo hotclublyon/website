@@ -1,6 +1,6 @@
 ---
 title: "음악가"
-chapo: "Hot Club에서의 공연, 연습, 그리고 공연 준비."
+chapo: "Hot Club에서의 공연과 공연 준비."
 ---
 
 ## 공연 제안하기
@@ -17,10 +17,6 @@ chapo: "Hot Club에서의 공연, 연습, 그리고 공연 준비."
 ## 공연 준비
 
 {{< bouton texte="클럽 기술 사양서 (PDF, 프랑스어)" lien="/documents/fiche-technique.pdf" style="ligne" icone="download" >}}
-
-## 클럽에서 연습하기
-
-연습 시간을 예약하시려면 [repetition@hotclubjazzlyon.com](mailto:repetition@hotclubjazzlyon.com)으로 연락해 주세요.
 
 ## 잼 세션 참여하기
 

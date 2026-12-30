@@ -6,7 +6,7 @@ image: /media/club/salle-panorama.jpg
 
 ゲストの皆さまと、本物の雰囲気と感動に満ちた夜を過ごしていただけるよう、イベントの準備をお手伝いします。
 
-{{< bouton texte="見積もりを依頼する" lien="mailto:privatisation@hotclubjazzlyon.com?subject=Private%20hire" icone="mail" >}}
+{{< bouton texte="見積もりを依頼する" lien="mailto:hotclub.contact@gmail.com?subject=Private%20hire" icone="mail" >}}
 
 ## 本物の空間
 

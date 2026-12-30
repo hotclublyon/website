@@ -34,11 +34,11 @@ Ja. Sie öffnet 1 Stunde vor dem Konzert, in der Pause und nach der Vorstellung.
 {{< /faq >}}
 
 {{< faq "Ist der Saal für Menschen mit Hörbeeinträchtigung ausgestattet?" "accessibilite" >}}
-Ja, der Saal verfügt über eine Induktionsschleife. Bei weiteren Fragen zur Barrierefreiheit [schreiben Sie uns](mailto:contact@hotclubjazzlyon.com) bitte vor Ihrem Besuch.
+Ja, der Saal verfügt über eine Induktionsschleife. Bei weiteren Fragen zur Barrierefreiheit [schreiben Sie uns](mailto:hotclub.contact@gmail.com) bitte vor Ihrem Besuch.
 {{< /faq >}}
 
 {{< faq "Ich habe im Club etwas verloren. Was tun?" "objets-trouves" >}}
-[Schreiben Sie uns](mailto:contact@hotclubjazzlyon.com?subject=Fundsache) mit dem Datum des Konzerts und einer Beschreibung des Gegenstands.
+[Schreiben Sie uns](mailto:hotclub.contact@gmail.com?subject=Fundsache) mit dem Datum des Konzerts und einer Beschreibung des Gegenstands.
 {{< /faq >}}
 
 ## Mit dem Club arbeiten
@@ -48,7 +48,7 @@ Füllen Sie das Bewerbungsformular aus und fügen Sie Ihre Aufnahmen hinzu. Die 
 {{< /faq >}}
 
 {{< faq "Bietet der Hot Club Residenzen an?" "residences" >}}
-[Schreiben Sie uns](mailto:contact@hotclubjazzlyon.com?subject=Residenz) und stellen Sie uns Ihr Projekt vor. Für einen einfachen Probentermin: [repetition@hotclubjazzlyon.com](mailto:repetition@hotclubjazzlyon.com).
+[Schreiben Sie uns](mailto:hotclub.contact@gmail.com?subject=Residenz) und stellen Sie uns Ihr Projekt vor.
 {{< /faq >}}
 
 {{< faq "Kann man den Hot Club privat mieten?" "privatisation" >}}
@@ -60,7 +60,7 @@ Schauen Sie auf die Seite [Partner](/partenaires/) und nehmen Sie Kontakt mit un
 {{< /faq >}}
 
 {{< faq "Ich arbeite für ein Medium. An wen wende ich mich?" "presse" >}}
-Schreiben Sie an [contact@hotclubjazzlyon.com](mailto:contact@hotclubjazzlyon.com?subject=Presse) und nennen Sie Ihr Medium und das betreffende Konzert.
+Schreiben Sie an [hotclub.contact@gmail.com](mailto:hotclub.contact@gmail.com?subject=Presse) und nennen Sie Ihr Medium und das betreffende Konzert.
 {{< /faq >}}
 
 {{< faq "Wie kann ich ehrenamtlich mithelfen?" "benevole" >}}

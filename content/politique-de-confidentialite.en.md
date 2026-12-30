@@ -25,4 +25,4 @@ If you write to us or subscribe to the newsletter, your address is used only to 
 
 ## Your rights
 
-You can ask to access, correct or delete your data by writing to [contact@hotclubjazzlyon.com](mailto:contact@hotclubjazzlyon.com). You can also lodge a complaint with the French data protection authority, the [CNIL](https://www.cnil.fr/en).
+You can ask to access, correct or delete your data by writing to [hotclub.contact@gmail.com](mailto:hotclub.contact@gmail.com). You can also lodge a complaint with the French data protection authority, the [CNIL](https://www.cnil.fr/en).

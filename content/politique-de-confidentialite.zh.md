@@ -25,4 +25,4 @@ chapo: "本网站不使用 Cookie，也不统计您的访问。"
 
 ## 您的权利
 
-您可以写信至 [contact@hotclubjazzlyon.com](mailto:contact@hotclubjazzlyon.com)，要求查阅、更正或删除您的数据，也可以向法国数据保护机构 [CNIL](https://www.cnil.fr/en) 投诉。
+您可以写信至 [hotclub.contact@gmail.com](mailto:hotclub.contact@gmail.com)，要求查阅、更正或删除您的数据，也可以向法国数据保护机构 [CNIL](https://www.cnil.fr/en) 投诉。

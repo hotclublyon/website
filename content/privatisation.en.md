@@ -6,7 +6,7 @@ image: /media/club/salle-panorama.jpg
 
 We prepare your event so that you and your guests can enjoy an authentic evening full of emotion.
 
-{{< bouton texte="Request a quote" lien="mailto:privatisation@hotclubjazzlyon.com?subject=Private%20hire" icone="mail" >}}
+{{< bouton texte="Request a quote" lien="mailto:hotclub.contact@gmail.com?subject=Private%20hire" icone="mail" >}}
 
 ## An authentic setting
 

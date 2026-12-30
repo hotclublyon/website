@@ -6,7 +6,7 @@ image: /media/club/salle-panorama.jpg
 
 Wij bereiden je evenement voor, zodat jij en je gasten kunnen genieten van een authentieke avond vol emotie.
 
-{{< bouton texte="Offerte aanvragen" lien="mailto:privatisation@hotclubjazzlyon.com?subject=Priv%C3%A9feest" icone="mail" >}}
+{{< bouton texte="Offerte aanvragen" lien="mailto:hotclub.contact@gmail.com?subject=Priv%C3%A9feest" icone="mail" >}}
 
 ## Een authentiek decor
 

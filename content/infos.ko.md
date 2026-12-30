@@ -34,11 +34,11 @@ chapo: "오시는 길, 문의, 공연 신청, 대관까지 자주 묻는 질문�
 {{< /faq >}}
 
 {{< faq "청각이 불편한 분을 위한 설비가 있나요?" "accessibilite" >}}
-네, 자기 유도 루프 방식의 음향 증폭 설비가 있습니다. 그 밖의 접근성 관련 문의는 방문 전에 [이메일](mailto:contact@hotclubjazzlyon.com)로 보내 주세요.
+네, 자기 유도 루프 방식의 음향 증폭 설비가 있습니다. 그 밖의 접근성 관련 문의는 방문 전에 [이메일](mailto:hotclub.contact@gmail.com)로 보내 주세요.
 {{< /faq >}}
 
 {{< faq "클럽에서 물건을 잃어버렸어요. 어떻게 하나요?" "objets-trouves" >}}
-공연 날짜와 물건의 특징을 적어 [이메일](mailto:contact@hotclubjazzlyon.com?subject=Lost%20property)로 보내 주세요.
+공연 날짜와 물건의 특징을 적어 [이메일](mailto:hotclub.contact@gmail.com?subject=Lost%20property)로 보내 주세요.
 {{< /faq >}}
 
 ## 클럽과 함께 일하기
@@ -48,7 +48,7 @@ chapo: "오시는 길, 문의, 공연 신청, 대관까지 자주 묻는 질문�
 {{< /faq >}}
 
 {{< faq "레지던시를 운영하나요?" "residences" >}}
-[이메일](mailto:contact@hotclubjazzlyon.com?subject=Residency)로 프로젝트를 소개해 주세요. 연습 시간만 필요하시면 [repetition@hotclubjazzlyon.com](mailto:repetition@hotclubjazzlyon.com)으로 문의하세요.
+[이메일](mailto:hotclub.contact@gmail.com?subject=Residency)로 프로젝트를 소개해 주세요.
 {{< /faq >}}
 
 {{< faq "클럽을 대관할 수 있나요?" "privatisation" >}}
@@ -60,7 +60,7 @@ chapo: "오시는 길, 문의, 공연 신청, 대관까지 자주 묻는 질문�
 {{< /faq >}}
 
 {{< faq "언론 관계자입니다. 어디로 연락하나요?" "presse" >}}
-매체 이름과 관련 공연을 적어 [contact@hotclubjazzlyon.com](mailto:contact@hotclubjazzlyon.com?subject=Press)으로 보내 주세요.
+매체 이름과 관련 공연을 적어 [hotclub.contact@gmail.com](mailto:hotclub.contact@gmail.com?subject=Press)으로 보내 주세요.
 {{< /faq >}}
 
 {{< faq "자원봉사는 어떻게 신청하나요?" "benevole" >}}

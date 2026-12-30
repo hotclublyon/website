@@ -9,4 +9,4 @@ chapo: "Gracias a quienes mantienen vivo el jazz con nosotros."
 
 Empresa, institución, medio de comunicación o escuela de música: asocia tu imagen al club de jazz en activo más antiguo de Europa y apoya la creación local. Escríbenos para hablarlo.
 
-{{< bouton texte="Contactar" lien="mailto:contact@hotclubjazzlyon.com?subject=Colaboraci%C3%B3n" icone="mail" >}}
+{{< bouton texte="Contactar" lien="mailto:hotclub.contact@gmail.com?subject=Colaboraci%C3%B3n" icone="mail" >}}

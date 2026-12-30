@@ -1,6 +1,6 @@
 ---
 title: "Musicisti"
-chapo: "Suonare all’Hot Club, provare, prepararsi al concerto."
+chapo: "Suonare all’Hot Club, prepararsi al concerto."
 ---
 
 ## Proporre un concerto
@@ -17,10 +17,6 @@ chapo: "Suonare all’Hot Club, provare, prepararsi al concerto."
 ## Prepararsi
 
 {{< bouton texte="Scheda tecnica del club (PDF, in francese)" lien="/documents/fiche-technique.pdf" style="ligne" icone="download" >}}
-
-## Provare al club
-
-Per prenotare una fascia oraria di prove, scrivi a [repetition@hotclubjazzlyon.com](mailto:repetition@hotclubjazzlyon.com).
 
 ## Venire a una jam
 

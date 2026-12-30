@@ -25,4 +25,4 @@ chapo: "このサイトはCookieを使用せず、訪問の計測も行いませ
 
 ## お客様の権利
 
-ご自身のデータの開示、訂正、削除をご希望の場合は、[contact@hotclubjazzlyon.com](mailto:contact@hotclubjazzlyon.com) までご連絡ください。フランスのデータ保護機関[CNIL](https://www.cnil.fr/en)に苦情を申し立てることもできます。
+ご自身のデータの開示、訂正、削除をご希望の場合は、[hotclub.contact@gmail.com](mailto:hotclub.contact@gmail.com) までご連絡ください。フランスのデータ保護機関[CNIL](https://www.cnil.fr/en)に苦情を申し立てることもできます。

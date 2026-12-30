@@ -1,6 +1,6 @@
 ---
 title: "Musicians"
-chapo: "Playing at the Hot Club, rehearsing, getting ready for your concert."
+chapo: "Playing at the Hot Club, getting ready for your concert."
 ---
 
 ## Propose a concert
@@ -17,10 +17,6 @@ chapo: "Playing at the Hot Club, rehearsing, getting ready for your concert."
 ## Getting ready
 
 {{< bouton texte="Club technical sheet (PDF, French)" lien="/documents/fiche-technique.pdf" style="ligne" icone="download" >}}
-
-## Rehearse at the club
-
-To book a rehearsal slot, write to [repetition@hotclubjazzlyon.com](mailto:repetition@hotclubjazzlyon.com).
 
 ## Come and jam
 

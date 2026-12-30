@@ -35,11 +35,11 @@ Sim. Ele abre 1 hora antes do show, durante o intervalo e depois da apresentaç�
 {{< /faq >}}
 
 {{< faq "A sala é equipada para pessoas com deficiência auditiva?" "accessibilite" >}}
-Sim, a sala tem um sistema de aro magnético de indução. Para qualquer outra dúvida sobre acessibilidade, [escreva para nós](mailto:contact@hotclubjazzlyon.com) antes da sua visita.
+Sim, a sala tem um sistema de aro magnético de indução. Para qualquer outra dúvida sobre acessibilidade, [escreva para nós](mailto:hotclub.contact@gmail.com) antes da sua visita.
 {{< /faq >}}
 
 {{< faq "Perdi um objeto no clube. O que fazer?" "objets-trouves" >}}
-[Escreva para nós](mailto:contact@hotclubjazzlyon.com?subject=Objeto%20perdido) informando a data do show e a descrição do objeto.
+[Escreva para nós](mailto:hotclub.contact@gmail.com?subject=Objeto%20perdido) informando a data do show e a descrição do objeto.
 {{< /faq >}}
 
 ## Trabalhar com o clube
@@ -49,7 +49,7 @@ Preencha o formulário de programação com as suas gravações. As etapas estã
 {{< /faq >}}
 
 {{< faq "O Hot Club recebe residências artísticas?" "residences" >}}
-[Escreva para nós](mailto:contact@hotclubjazzlyon.com?subject=Resid%C3%AAncia) para apresentar o seu projeto. Para um horário de ensaio: [repetition@hotclubjazzlyon.com](mailto:repetition@hotclubjazzlyon.com).
+[Escreva para nós](mailto:hotclub.contact@gmail.com?subject=Resid%C3%AAncia) para apresentar o seu projeto.
 {{< /faq >}}
 
 {{< faq "É possível alugar o Hot Club para um evento privado?" "privatisation" >}}
@@ -61,7 +61,7 @@ Consulte a página [Parceiros](/partenaires/) e entre em contato.
 {{< /faq >}}
 
 {{< faq "Sou da imprensa. Com quem devo falar?" "presse" >}}
-Escreva para [contact@hotclubjazzlyon.com](mailto:contact@hotclubjazzlyon.com?subject=Imprensa) informando o seu veículo e o show em questão.
+Escreva para [hotclub.contact@gmail.com](mailto:hotclub.contact@gmail.com?subject=Imprensa) informando o seu veículo e o show em questão.
 {{< /faq >}}
 
 {{< faq "Como participar do voluntariado?" "benevole" >}}

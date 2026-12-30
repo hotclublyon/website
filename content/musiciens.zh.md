@@ -1,6 +1,6 @@
 ---
 title: "音乐人"
-chapo: "在 Hot Club 演出、排练，为登台做准备。"
+chapo: "在 Hot Club 演出，为登台做准备。"
 ---
 
 ## 申请演出
@@ -17,10 +17,6 @@ chapo: "在 Hot Club 演出、排练，为登台做准备。"
 ## 演出准备
 
 {{< bouton texte="俱乐部技术说明（PDF，法语）" lien="/documents/fiche-technique.pdf" style="ligne" icone="download" >}}
-
-## 在俱乐部排练
-
-如需预约排练时段，请写信至 [repetition@hotclubjazzlyon.com](mailto:repetition@hotclubjazzlyon.com)。
 
 ## 参加即兴演奏
 

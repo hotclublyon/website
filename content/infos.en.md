@@ -34,11 +34,11 @@ Yes. It opens 1 hour before the concert, then during the interval and after the 
 {{< /faq >}}
 
 {{< faq "Is the venue equipped for people with hearing loss?" "accessibilite" >}}
-Yes, the room has a magnetic induction loop. For any other accessibility question, please [write to us](mailto:contact@hotclubjazzlyon.com) before your visit.
+Yes, the room has a magnetic induction loop. For any other accessibility question, please [write to us](mailto:hotclub.contact@gmail.com) before your visit.
 {{< /faq >}}
 
 {{< faq "I lost something at the club, what should I do?" "objets-trouves" >}}
-[Write to us](mailto:contact@hotclubjazzlyon.com?subject=Lost%20property) with the date of the concert and a description of the item.
+[Write to us](mailto:hotclub.contact@gmail.com?subject=Lost%20property) with the date of the concert and a description of the item.
 {{< /faq >}}
 
 ## Working with the club
@@ -48,7 +48,7 @@ Fill in the booking form with your recordings. The steps are described on the [M
 {{< /faq >}}
 
 {{< faq "Does the Hot Club host residencies?" "residences" >}}
-[Write to us](mailto:contact@hotclubjazzlyon.com?subject=Residency) about your project. For a rehearsal slot: [repetition@hotclubjazzlyon.com](mailto:repetition@hotclubjazzlyon.com).
+[Write to us](mailto:hotclub.contact@gmail.com?subject=Residency) about your project.
 {{< /faq >}}
 
 {{< faq "Can I hire the club for a private event?" "privatisation" >}}
@@ -60,7 +60,7 @@ See the [Partners](/partenaires/) page and get in touch.
 {{< /faq >}}
 
 {{< faq "I work for the press, who should I contact?" "presse" >}}
-Write to [contact@hotclubjazzlyon.com](mailto:contact@hotclubjazzlyon.com?subject=Press), mentioning your publication and the concert concerned.
+Write to [hotclub.contact@gmail.com](mailto:hotclub.contact@gmail.com?subject=Press), mentioning your publication and the concert concerned.
 {{< /faq >}}
 
 {{< faq "How do I become a volunteer?" "benevole" >}}

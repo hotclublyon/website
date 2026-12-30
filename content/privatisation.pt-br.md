@@ -6,7 +6,7 @@ image: /media/club/salle-panorama.jpg
 
 Preparamos o seu evento para que você e seus convidados aproveitem uma noite autêntica e cheia de emoção.
 
-{{< bouton texte="Pedir um orçamento" lien="mailto:privatisation@hotclubjazzlyon.com?subject=Evento%20privado" icone="mail" >}}
+{{< bouton texte="Pedir um orçamento" lien="mailto:hotclub.contact@gmail.com?subject=Evento%20privado" icone="mail" >}}
 
 ## Um cenário autêntico
 

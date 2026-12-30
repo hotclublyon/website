@@ -25,4 +25,4 @@ Wenn Sie uns schreiben oder den Newsletter abonnieren, verwenden wir Ihre Adress
 
 ## Ihre Rechte
 
-Sie können Auskunft über Ihre Daten sowie deren Berichtigung oder Löschung verlangen: Schreiben Sie an [contact@hotclubjazzlyon.com](mailto:contact@hotclubjazzlyon.com). Sie können sich auch bei der französischen Datenschutzbehörde [CNIL](https://www.cnil.fr/en) beschweren.
+Sie können Auskunft über Ihre Daten sowie deren Berichtigung oder Löschung verlangen: Schreiben Sie an [hotclub.contact@gmail.com](mailto:hotclub.contact@gmail.com). Sie können sich auch bei der französischen Datenschutzbehörde [CNIL](https://www.cnil.fr/en) beschweren.

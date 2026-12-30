@@ -25,4 +25,4 @@ Si vous nous écrivez ou vous inscrivez à la newsletter, votre adresse sert uni
 
 ## Vos droits
 
-Vous pouvez demander l’accès à vos données, leur rectification ou leur suppression en écrivant à [contact@hotclubjazzlyon.com](mailto:contact@hotclubjazzlyon.com). Vous pouvez aussi adresser une réclamation à la [CNIL](https://www.cnil.fr/).
+Vous pouvez demander l’accès à vos données, leur rectification ou leur suppression en écrivant à [hotclub.contact@gmail.com](mailto:hotclub.contact@gmail.com). Vous pouvez aussi adresser une réclamation à la [CNIL](https://www.cnil.fr/).

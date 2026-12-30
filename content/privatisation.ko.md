@@ -6,7 +6,7 @@ image: /media/club/salle-panorama.jpg
 
 손님들과 함께 감동 가득한 특별한 밤을 즐기실 수 있도록 행사를 준비해 드립니다.
 
-{{< bouton texte="견적 문의" lien="mailto:privatisation@hotclubjazzlyon.com?subject=Private%20hire" icone="mail" >}}
+{{< bouton texte="견적 문의" lien="mailto:hotclub.contact@gmail.com?subject=Private%20hire" icone="mail" >}}
 
 ## 옛 모습 그대로의 공간
 

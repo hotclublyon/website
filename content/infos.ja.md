@@ -35,11 +35,11 @@ chapo: "アクセス、お問い合わせ、出演、貸切など、よくある
 {{< /faq >}}
 
 {{< faq "聴覚に障がいのある方向けの設備はありますか？" "accessibilite" >}}
-はい。会場には磁気ループ（ヒアリングループ）が備わっています。その他のバリアフリーに関するご質問は、ご来場前に[メール](mailto:contact@hotclubjazzlyon.com)でお問い合わせください。
+はい。会場には磁気ループ（ヒアリングループ）が備わっています。その他のバリアフリーに関するご質問は、ご来場前に[メール](mailto:hotclub.contact@gmail.com)でお問い合わせください。
 {{< /faq >}}
 
 {{< faq "忘れ物をした場合は？" "objets-trouves" >}}
-公演の日付と品物の特徴を添えて、[メール](mailto:contact@hotclubjazzlyon.com?subject=Lost%20property)でご連絡ください。
+公演の日付と品物の特徴を添えて、[メール](mailto:hotclub.contact@gmail.com?subject=Lost%20property)でご連絡ください。
 {{< /faq >}}
 
 ## クラブと活動したい方へ
@@ -49,7 +49,7 @@ chapo: "アクセス、お問い合わせ、出演、貸切など、よくある
 {{< /faq >}}
 
 {{< faq "レジデンス（滞在制作）は受け入れていますか？" "residences" >}}
-[メール](mailto:contact@hotclubjazzlyon.com?subject=Residency)で企画をお知らせください。リハーサル枠のご希望は [repetition@hotclubjazzlyon.com](mailto:repetition@hotclubjazzlyon.com) まで。
+[メール](mailto:hotclub.contact@gmail.com?subject=Residency)で企画をお知らせください。
 {{< /faq >}}
 
 {{< faq "クラブを貸し切ることはできますか？" "privatisation" >}}
@@ -61,7 +61,7 @@ chapo: "アクセス、お問い合わせ、出演、貸切など、よくある
 {{< /faq >}}
 
 {{< faq "メディア関係者の連絡先は？" "presse" >}}
-媒体名と対象の公演を明記のうえ、[contact@hotclubjazzlyon.com](mailto:contact@hotclubjazzlyon.com?subject=Press) までご連絡ください。
+媒体名と対象の公演を明記のうえ、[hotclub.contact@gmail.com](mailto:hotclub.contact@gmail.com?subject=Press) までご連絡ください。
 {{< /faq >}}
 
 {{< faq "ボランティアになるには？" "benevole" >}}

@@ -34,11 +34,11 @@ Ja. Die gaat 1 uur voor het concert open, en ook in de pauze en na afloop.
 {{< /faq >}}
 
 {{< faq "Is de zaal uitgerust voor slechthorenden?" "accessibilite" >}}
-Ja, de zaal heeft een ringleiding. Heb je andere vragen over toegankelijkheid, [schrijf ons](mailto:contact@hotclubjazzlyon.com) dan voor je bezoek.
+Ja, de zaal heeft een ringleiding. Heb je andere vragen over toegankelijkheid, [schrijf ons](mailto:hotclub.contact@gmail.com) dan voor je bezoek.
 {{< /faq >}}
 
 {{< faq "Ik ben iets kwijtgeraakt in de club, wat nu?" "objets-trouves" >}}
-[Schrijf ons](mailto:contact@hotclubjazzlyon.com?subject=Verloren%20voorwerp) met de datum van het concert en een beschrijving van het voorwerp.
+[Schrijf ons](mailto:hotclub.contact@gmail.com?subject=Verloren%20voorwerp) met de datum van het concert en een beschrijving van het voorwerp.
 {{< /faq >}}
 
 ## Samenwerken met de club
@@ -48,7 +48,7 @@ Vul het aanmeldformulier in en voeg je opnames toe. De stappen staan op de pagin
 {{< /faq >}}
 
 {{< faq "Biedt de Hot Club residenties aan?" "residences" >}}
-[Schrijf ons](mailto:contact@hotclubjazzlyon.com?subject=Residentie) en stel je project voor. Alleen een repetitiemoment nodig? [repetition@hotclubjazzlyon.com](mailto:repetition@hotclubjazzlyon.com).
+[Schrijf ons](mailto:hotclub.contact@gmail.com?subject=Residentie) en stel je project voor.
 {{< /faq >}}
 
 {{< faq "Kan ik de Hot Club huren voor een privéfeest?" "privatisation" >}}
@@ -60,7 +60,7 @@ Bekijk de pagina [Partners](/partenaires/) en neem contact met ons op.
 {{< /faq >}}
 
 {{< faq "Ik werk voor de pers, met wie neem ik contact op?" "presse" >}}
-Schrijf naar [contact@hotclubjazzlyon.com](mailto:contact@hotclubjazzlyon.com?subject=Pers) en vermeld je medium en het concert waar het om gaat.
+Schrijf naar [hotclub.contact@gmail.com](mailto:hotclub.contact@gmail.com?subject=Pers) en vermeld je medium en het concert waar het om gaat.
 {{< /faq >}}
 
 {{< faq "Hoe word ik vrijwilliger?" "benevole" >}}

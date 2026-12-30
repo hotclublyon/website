@@ -9,7 +9,7 @@ Association Hot Club de Lyon, représentée par son président.\
 Déclarée à la préfecture du Rhône sous le numéro W691052463\
 SIRET : 779 827 450 00031\
 Téléphone : 04 78 39 54 74\
-E-mail : [contact@hotclubjazzlyon.com](mailto:contact@hotclubjazzlyon.com)
+E-mail : [hotclub.contact@gmail.com](mailto:hotclub.contact@gmail.com)
 
 ## Hébergement
 

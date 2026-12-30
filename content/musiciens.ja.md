@@ -1,6 +1,6 @@
 ---
 title: "ミュージシャンの方へ"
-chapo: "Hot Clubでの出演、リハーサル、本番の準備について。"
+chapo: "Hot Clubでの出演、本番の準備について。"
 ---
 
 ## 出演を申し込む
@@ -17,10 +17,6 @@ chapo: "Hot Clubでの出演、リハーサル、本番の準備について。"
 ## 本番の準備
 
 {{< bouton texte="クラブの技術資料（PDF、フランス語）" lien="/documents/fiche-technique.pdf" style="ligne" icone="download" >}}
-
-## クラブでリハーサルする
-
-リハーサル枠のご予約は [repetition@hotclubjazzlyon.com](mailto:repetition@hotclubjazzlyon.com) までご連絡ください。
 
 ## ジャムに参加する
 
