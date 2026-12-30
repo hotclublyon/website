@@ -1,96 +1,41 @@
-# Équipe affichée sur la page « Le Hot Club ». Photo (assets/media/equipe/) et bio sont facultatives.
-# La bio ne s'affiche que dans les langues renseignées : bio: { fr: "…", en: "…" }
-- groupe: { fr: "Conseil d’administration", en: "Board", es: "Junta directiva", pt-br: "Conselho de administração", zh: "理事会", ja: "理事会", it: "Consiglio direttivo", de: "Vorstand", nl: "Bestuur", ko: "이사회" }
+# Équipe affichée sur la page « Le Hot Club ». Textes repris de https://www.hotclubjazzlyon.com/lequipe-du-hot/
+# Photo (assets/media/equipe/) et bio (deuxième ligne) sont facultatives. La bio ne s'affiche que dans les langues renseignées.
+- groupe: { fr: "Membres du conseil d’administration", en: "Board members", es: "Miembros de la junta directiva", pt-br: "Membros do conselho de administração", it: "Membri del consiglio direttivo", de: "Mitglieder des Vorstands", nl: "Bestuursleden", zh: "理事会成员", ja: "理事会メンバー", ko: "이사회 구성원" }
   membres:
     - nom: "Ludwig Laisné"
       photo: /media/equipe/ludwig-laisne.jpg
-      bio:
-        fr: "Ingénieur du son, passionné de jazz et membre de l’Académie du Jazz. Responsable des commissions programmation et technique."
-        en: "Sound engineer, jazz enthusiast and member of the Académie du Jazz. Heads the programming and technical committees."
-        es: "Especialista en ingeniería de sonido, amante del jazz y miembro de la Académie du Jazz. Responsable de las comisiones de programación y técnica."
-        pt-br: "Profissional de engenharia de som, amante do jazz e integrante da Académie du Jazz. Responsável pelas comissões de programação e técnica."
-        it: "Tecnico del suono, amante del jazz e membro dell’Académie du Jazz. Responsabile delle commissioni programmazione e tecnica."
-        de: "Beruflich in der Tontechnik, jazzbegeistert und Mitglied der Académie du Jazz. Leitung der Kommissionen Programm und Technik."
-        nl: "Geluidstechnicus, jazzliefhebber en lid van de Académie du Jazz. Verantwoordelijk voor de commissies programmering en techniek."
-        zh: "录音师，爵士乐爱好者，法国爵士学院（Académie du Jazz）成员。负责节目策划委员会和技术委员会。"
-        ja: "サウンドエンジニア。ジャズ愛好家で、アカデミー・デュ・ジャズ会員。プログラム委員会と技術委員会の責任者。"
-        ko: "음향 엔지니어이자 재즈 애호가, 아카데미 뒤 재즈(Académie du Jazz) 회원. 프로그램 위원회와 기술 위원회 책임자."
-      role: { fr: "Président", en: "President", es: "Presidencia", pt-br: "Presidência", zh: "主席", ja: "会長", it: "Presidenza", de: "Vorsitz", nl: "Voorzitter", ko: "회장" }
+      role: { fr: "Président, responsable des commissions programmation et technique", en: "President, head of the programming and technical committees", es: "Presidencia, responsable de las comisiones de programación y técnica", pt-br: "Presidência, responsável pelas comissões de programação e técnica", it: "Presidenza, responsabile delle commissioni programmazione e tecnica", de: "Vorsitz, Leitung der Kommissionen Programm und Technik", nl: "Voorzitter, verantwoordelijk voor de commissies programmering en techniek", zh: "主席，负责节目策划委员会和技术委员会", ja: "会長、プログラム委員会・技術委員会責任者", ko: "회장, 프로그램 위원회 및 기술 위원회 책임자" }
     - nom: "Gilles Regal"
       photo: /media/equipe/gilles-regal.jpg
-      bio:
-        fr: "Responsable de la billetterie et des commissions infrastructures, accueil et bénévolat."
-        en: "Heads the box office and the premises, welcome and volunteering committees."
-        es: "Responsable de la taquilla y de las comisiones de infraestructuras, acogida y voluntariado."
-        pt-br: "Responsável pela bilheteria e pelas comissões de infraestrutura, recepção e voluntariado."
-        it: "Responsabile della biglietteria e delle commissioni infrastrutture, accoglienza e volontariato."
-        de: "Leitung des Ticketverkaufs und der Kommissionen Räumlichkeiten, Empfang und Ehrenamt."
-        nl: "Verantwoordelijk voor de ticketverkoop en de commissies infrastructuur, onthaal en vrijwilligerswerk."
-        zh: "负责票务，以及设施、接待与志愿者委员会。"
-        ja: "チケット販売、および施設、受付・ボランティア各委員会の責任者。"
-        ko: "매표, 그리고 시설 위원회와 관객 안내·자원봉사 위원회 책임자."
-      role: { fr: "Secrétaire", en: "Secretary", es: "Secretaría", pt-br: "Secretaria", zh: "秘书", ja: "書記", it: "Segreteria", de: "Schriftführung", nl: "Secretaris", ko: "총무" }
+      role: { fr: "Secrétaire, responsable de la billetterie et des commissions infrastructures, accueil et bénévolat", en: "Secretary, head of the box office and of the premises, welcome and volunteering committees", es: "Secretaría, responsable de la taquilla y de las comisiones de infraestructuras, acogida y voluntariado", pt-br: "Secretaria, responsável pela bilheteria e pelas comissões de infraestrutura, recepção e voluntariado", it: "Segreteria, responsabile della biglietteria e delle commissioni infrastrutture, accoglienza e volontariato", de: "Schriftführung, Leitung des Ticketverkaufs und der Kommissionen Räumlichkeiten, Empfang und Ehrenamt", nl: "Secretaris, verantwoordelijk voor de ticketverkoop en de commissies infrastructuur, onthaal en vrijwilligerswerk", zh: "秘书，负责票务以及设施、接待与志愿者委员会", ja: "書記、チケット販売および施設、受付・ボランティア各委員会責任者", ko: "총무, 매표 및 시설 위원회, 관객 안내·자원봉사 위원회 책임자" }
     - nom: "Jamel-Cédric Lema"
       photo: /media/equipe/jamel-cedric-lema.jpg
-      bio:
-        fr: "Responsable de la commission financements."
-        en: "Heads the funding committee."
-        es: "Responsable de la comisión de financiación."
-        pt-br: "Responsável pela comissão de financiamento."
-        it: "Responsabile della commissione finanziamenti."
-        de: "Leitung der Kommission Finanzierung."
-        nl: "Verantwoordelijk voor de commissie financiering."
-        zh: "负责筹资委员会。"
-        ja: "資金調達委員会の責任者。"
-        ko: "재원 마련 위원회 책임자."
-      role: { fr: "Trésorier", en: "Treasurer", es: "Tesorería", pt-br: "Tesouraria", zh: "财务", ja: "会計", it: "Tesoreria", de: "Finanzen", nl: "Penningmeester", ko: "회계" }
+      role: { fr: "Trésorier, responsable de la commission financements", en: "Treasurer, head of the funding committee", es: "Tesorería, responsable de la comisión de financiación", pt-br: "Tesouraria, responsável pela comissão de financiamento", it: "Tesoreria, responsabile della commissione finanziamenti", de: "Finanzen, Leitung der Kommission Finanzierung", nl: "Penningmeester, verantwoordelijk voor de commissie financiering", zh: "财务，负责筹资委员会", ja: "会計、資金調達委員会責任者", ko: "회계, 재원 마련 위원회 책임자" }
     - nom: "Martine Couttelin"
       photo: /media/equipe/martine-couttelin.jpg
-      bio:
-        fr: "Commission accueil et bénévolat."
-        en: "Welcome and volunteering committee."
-        es: "Comisión de acogida y voluntariado."
-        pt-br: "Comissão de recepção e voluntariado."
-        it: "Commissione accoglienza e volontariato."
-        de: "Kommission Empfang und Ehrenamt."
-        nl: "Commissie onthaal en vrijwilligerswerk."
-        zh: "接待与志愿者委员会。"
-        ja: "受付・ボランティア委員会。"
-        ko: "관객 안내·자원봉사 위원회."
-      role: { fr: "Membre du conseil d’administration", en: "Board member", es: "Miembro de la junta directiva", pt-br: "Integrante do conselho de administração", zh: "理事", ja: "理事", it: "Membro del consiglio direttivo", de: "Vorstandsmitglied", nl: "Bestuurslid", ko: "이사" }
+      role: { fr: "Commission accueil et bénévolat", en: "Welcome and volunteering committee", es: "Comisión de acogida y voluntariado", pt-br: "Comissão de recepção e voluntariado", it: "Commissione accoglienza e volontariato", de: "Kommission Empfang und Ehrenamt", nl: "Commissie onthaal en vrijwilligerswerk", zh: "接待与志愿者委员会", ja: "受付・ボランティア委員会", ko: "관객 안내·자원봉사 위원회" }
     - nom: "Adrien Bernet"
       photo: /media/equipe/adrien-bernet.jpg
-      bio:
-        fr: "Batteur et compositeur, notamment des albums « Moment in Colour » et « Night Portrait ». Commission programmation."
-        en: "Drummer and composer, whose albums include “Moment in Colour” and “Night Portrait”. Programming committee."
-        es: "Batería y composición, con álbumes como «Moment in Colour» y «Night Portrait». Comisión de programación."
-        pt-br: "Bateria e composição, com álbuns como “Moment in Colour” e “Night Portrait”. Comissão de programação."
-        it: "Batteria e composizione, con album come «Moment in Colour» e «Night Portrait». Commissione programmazione."
-        de: "Schlagzeug und Komposition, unter anderem mit den Alben „Moment in Colour“ und „Night Portrait“. Kommission Programm."
-        nl: "Drummer en componist, met onder meer de albums “Moment in Colour” en “Night Portrait”. Commissie programmering."
-        zh: "鼓手、作曲家，专辑包括《Moment in Colour》和《Night Portrait》。节目策划委员会成员。"
-        ja: "ドラマー、作曲家。アルバムに『Moment in Colour』『Night Portrait』など。プログラム委員会。"
-        ko: "드러머이자 작곡가. 앨범으로 ‘Moment in Colour’, ‘Night Portrait’ 등이 있음. 프로그램 위원회."
-      role: { fr: "Membre du conseil d’administration", en: "Board member", es: "Miembro de la junta directiva", pt-br: "Integrante do conselho de administração", zh: "理事", ja: "理事", it: "Membro del consiglio direttivo", de: "Vorstandsmitglied", nl: "Bestuurslid", ko: "이사" }
+      role: { fr: "Commission programmation", en: "Programming committee", es: "Comisión de programación", pt-br: "Comissão de programação", it: "Commissione programmazione", de: "Kommission Programm", nl: "Commissie programmering", zh: "节目策划委员会", ja: "プログラム委員会", ko: "프로그램 위원회" }
     - nom: "Marion Batard"
       photo: /media/equipe/marion-batard.jpg
-      bio:
-        fr: "Commissions infrastructures, accueil et bénévolat."
-        en: "Premises, welcome and volunteering committees."
-        es: "Comisiones de infraestructuras, acogida y voluntariado."
-        pt-br: "Comissões de infraestrutura, recepção e voluntariado."
-        it: "Commissioni infrastrutture, accoglienza e volontariato."
-        de: "Kommissionen Räumlichkeiten, Empfang und Ehrenamt."
-        nl: "Commissies infrastructuur, onthaal en vrijwilligerswerk."
-        zh: "设施委员会、接待与志愿者委员会。"
-        ja: "施設委員会、受付・ボランティア委員会。"
-        ko: "시설 위원회, 관객 안내·자원봉사 위원회."
-      role: { fr: "Membre du conseil d’administration", en: "Board member", es: "Miembro de la junta directiva", pt-br: "Integrante do conselho de administração", zh: "理事", ja: "理事", it: "Membro del consiglio direttivo", de: "Vorstandsmitglied", nl: "Bestuurslid", ko: "이사" }
-- groupe: { fr: "Équipe salariée", en: "Staff", es: "Equipo", pt-br: "Equipe", zh: "工作团队", ja: "スタッフ", it: "Personale", de: "Festes Team", nl: "Vaste medewerkers", ko: "직원" }
+      role: { fr: "Commissions infrastructures, accueil et bénévolat", en: "Premises, welcome and volunteering committees", es: "Comisiones de infraestructuras, acogida y voluntariado", pt-br: "Comissões de infraestrutura, recepção e voluntariado", it: "Commissioni infrastrutture, accoglienza e volontariato", de: "Kommissionen Räumlichkeiten, Empfang und Ehrenamt", nl: "Commissies infrastructuur, onthaal en vrijwilligerswerk", zh: "设施委员会、接待与志愿者委员会", ja: "施設委員会、受付・ボランティア委員会", ko: "시설 위원회, 관객 안내·자원봉사 위원회" }
+- groupe: { fr: "Membres salariés", en: "Staff", es: "Personal", pt-br: "Equipe contratada", it: "Personale", de: "Festes Team", nl: "Vaste medewerkers", zh: "工作团队", ja: "スタッフ", ko: "직원" }
   membres:
     - nom: "Barnabé Millat"
       photo: /media/equipe/barnabe-millat.jpg
-      role: { fr: "Régisseur général et barman", en: "Stage manager and bar", es: "Regiduría general y bar", pt-br: "Direção técnica e bar", zh: "舞台技术总管兼酒吧", ja: "舞台監督・バー担当", it: "Direzione tecnica e bar", de: "Technische Leitung und Bar", nl: "Technische leiding en bar", ko: "무대 총괄 및 바" }
+      role: { fr: "Régisseur général et barman", en: "Stage manager and bar", es: "Regiduría general y bar", pt-br: "Direção técnica e bar", it: "Direzione tecnica e bar", de: "Technische Leitung und Bar", nl: "Technische leiding en bar", zh: "舞台技术总管兼酒吧", ja: "舞台監督・バー担当", ko: "무대 총괄 및 바" }
+      bio: { fr: "Régisseur technique et production", en: "Technical management and production", es: "Regiduría técnica y producción", pt-br: "Direção técnica e produção", it: "Direzione tecnica e produzione", de: "Technik und Produktion", nl: "Techniek en productie", zh: "技术管理与制作", ja: "技術管理・制作", ko: "기술 관리 및 제작" }
     - nom: "Alice Padioleau"
       photo: /media/equipe/alice-padioleau.jpg
-      role: { fr: "Administration, production et communication", en: "Administration, production and communication", es: "Administración, producción y comunicación", pt-br: "Administração, produção e comunicação", zh: "行政、制作与宣传", ja: "事務・制作・広報", it: "Amministrazione, produzione e comunicazione", de: "Verwaltung, Produktion und Kommunikation", nl: "Administratie, productie en communicatie", ko: "행정, 제작, 홍보" }
+      role: { fr: "Administration, production et communication", en: "Administration, production and communication", es: "Administración, producción y comunicación", pt-br: "Administração, produção e comunicação", it: "Amministrazione, produzione e comunicazione", de: "Verwaltung, Produktion und Kommunikation", nl: "Administratie, productie en communicatie", zh: "行政、制作与宣传", ja: "事務・制作・広報", ko: "행정, 제작, 홍보" }
+      bio: { fr: "Administration et subventions", en: "Administration and grants", es: "Administración y subvenciones", pt-br: "Administração e subvenções", it: "Amministrazione e sovvenzioni", de: "Verwaltung und Fördermittel", nl: "Administratie en subsidies", zh: "行政与资助申请", ja: "事務・助成金", ko: "행정 및 지원금" }
+- groupe: { fr: "Prestataires", en: "Service providers", es: "Colaboradores externos", pt-br: "Prestadores de serviços", it: "Collaboratori esterni", de: "Externe Dienstleister", nl: "Externe dienstverleners", zh: "合作服务商", ja: "外部協力", ko: "외부 협력" }
+  membres:
+    - nom: "Hélène Berly"
+      photo: /media/equipe/helene-berly.jpg
+      role: { fr: "Graphiste", en: "Graphic designer", es: "Diseño gráfico", pt-br: "Design gráfico", it: "Grafica", de: "Grafikdesign", nl: "Grafisch ontwerp", zh: "平面设计", ja: "グラフィックデザイン", ko: "그래픽 디자인" }
+      bio: { fr: "Identité visuelle", en: "Visual identity", es: "Identidad visual", pt-br: "Identidade visual", it: "Identità visiva", de: "Visuelle Identität", nl: "Visuele identiteit", zh: "视觉形象", ja: "ビジュアル・アイデンティティ", ko: "비주얼 아이덴티티" }
+    - nom: "Ouitec"
+      photo: /media/equipe/ouitec.png
+      role: { fr: "Partenaire numérique", en: "Digital partner", es: "Socio digital", pt-br: "Parceiro digital", it: "Partner digitale", de: "Digitalpartner", nl: "Digitale partner", zh: "数字技术合作伙伴", ja: "デジタルパートナー", ko: "디지털 파트너" }
