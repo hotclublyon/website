@@ -8,7 +8,7 @@
       {{- range .membres }}
       <li>
         {{- with .photo }}{{ partial "img.html" (dict "src" . "alt" "" "widths" (slice 120 240 360) "sizes" "88px" "ratio" 1.0) }}{{ end }}
-        <div><strong>{{ .nom }}</strong> <span>{{ index .role $lang | default .role.fr }}</span>{{ with .bio }}{{ with index . $lang }}<p>{{ . }}</p>{{ end }}{{ end }}</div>
+        <div><strong>{{ .nom }}</strong> <span>{{ index .role $lang | default .role.fr }}</span>{{ with .bio }}{{ with index . $lang }}<p>{{ . }}</p>{{ end }}{{ end }}{{ range .emails }}<a class="team__mail" href="mailto:{{ . }}">{{ . }}</a>{{ end }}</div>
       </li>
       {{- end }}
     </ul>
